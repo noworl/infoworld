@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-06T16:57:39.765775+00:00",
+  "updated_at": "2026-12-06T23:13:18.506084+00:00",
   "categories": {
     "急(hr)": [
+      {
+        "id": "b5244c96d1c7",
+        "title": "ALGERIA  Ahmed Khelifi خليفي أحمد – Sidi Rabi - Siara – Zed El Youm - ZEY 35 403 (Vinyl 7 inch, 45 RPM)",
+        "summary": "ALGERIA –&nbsp;ALGÉRIE&nbsp;Ahmed Khelifi&nbsp;خليفي أحمد&nbsp;–&nbsp;Sidi Rabi - Siara – Zed El Youm&nbsp;-&nbsp;ZEY 35 403 (Vinyl 7 inch, 45 RPM)The iconic singer Ahmed Khelifi (خليفي أحمد) (1921-2012), born Ahmed Al-Abbas Benaissa in Sidi Khaled, near Biskra, Algeria, was a master of Algerian Bed...",
+        "url": "https://music-republic-world-traditional.blogspot.com/2026/12/algeria-ahmed-khelifi-sidi-rabi-siara.html",
+        "source": "MusicRepublic - World Traditional Music from LPs and Cassettes",
+        "published": "2026-12-06T21:33:04+00:00"
+      },
       {
         "id": "3fa08aefbb2d",
         "title": "Dj Jordi Capra Chinese Eyes ( Fancy) RAP VII RMX",
@@ -523,14 +531,6 @@
         "published": "2026-07-31T21:55:25+00:00"
       },
       {
-        "id": "efb7516729f3",
-        "title": "SENEGAL – Chants et Rythmes Sénégalais – Ensemble Instrumental de l’A.C.A.S. – N’DARDISC 33-11",
-        "summary": "SENEGAL –&nbsp;SÉNÉGALChants et Rythmes Sénégalais – Ensemble Instrumental de l’A.C.A.S. – N’DARDISC 33-11&nbsp;(LP)This luminous album was released in 1974 on the legendary Senegalese record label N'Dardisc. Founded shortly after Senegal gained independence in 1960 by Louis Fourment, N'Dardisc wa...",
-        "url": "https://music-republic-world-traditional.blogspot.com/2026/07/senegal-senegal-chants-et-rythmes.html",
-        "source": "MusicRepublic - World Traditional Music from LPs and Cassettes",
-        "published": "2026-07-18T13:23:17+00:00"
-      },
-      {
         "id": "dd0293fd1172",
         "title": "《歷史文物：國立歷史博物館館刊》329期",
         "summary": "．作者：國立歷史博物館編 ．出版社：國立歷史博物館 ． 出版日期：2026年6月 ． ISSN：3134-69 [&#8230;]",
@@ -805,6 +805,38 @@
     ],
     "破(day)": [
       {
+        "id": "c5ea953353ea",
+        "title": "DreamScenes – December 2026",
+        "summary": "\"Lunar Reflections\" - DreamScenes for December 2026\n--- published on Ambientblog ---",
+        "url": "https://www.ambientblog.net/dreamscenes-december-2026/",
+        "source": "Ambientblog",
+        "published": "2026-12-06T21:55:00+00:00"
+      },
+      {
+        "id": "cb1a31548a48",
+        "title": "FAA is Ditching the Floppy Disk",
+        "summary": "Did you know that US Air Traffic Control still relies on Floppy Disks?! Floppy disks are used at 435 air traffic control facilities. Supporting a system from the 1980s, the disks manually update reference displays with weather, flight and approach info. The FAA hopes to be rid of the disks by 2028 a...",
+        "url": "https://blog.adafruit.com/2026/12/06/faa-is-ditching-the-floppy-disk/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-06T20:18:51+00:00"
+      },
+      {
+        "id": "bd7981418b53",
+        "title": "Adafruit Weekly Editorial Round-Up: Metro ESP32-P4 Winamp Music Player & more!",
+        "summary": "ADAFRUIT WEEKLY EDITORIAL ROUND-UP We’ve got so much happening here at Adafruit that it’s not always easy to keep up! Don’t fret, we’ve got you covered. Each week we’ll be posting a handy round-up of what we’ve been up to, ranging from learn guides to blog articles, videos, and more. BLOG Adafruit p...",
+        "url": "https://blog.adafruit.com/2026/12/06/672685/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-06T20:00:30+00:00"
+      },
+      {
+        "id": "faaf490589b7",
+        "title": "female:pressure has a new website, one that has grown with the collective",
+        "summary": "female:pressure has grown -- intersecting with issues beyond just being female, for one, and expanding in its reach and projects. Their website has been a resource of incalculable impact, so this ground-up rebuild is absolutely newsworthy. Here's what's new, and some music, too.\nThe post female:pres...",
+        "url": "https://cdm.link/femalepressure-has-a-new-website/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-06T17:30:08+00:00"
+      },
+      {
         "id": "22999980dbff",
         "title": "If amateur radio was a Neo Geo video game…",
         "summary": "EI3LH designed Morse Fighter: Radio Rumble, a concept for an arcade fighting game about amateur radio. It&#8217;s styled on an SNK game for the Neo Geo. The characters and artwork were generated with AI. Old Fred G3OLD throws pills in his 80 Meter Net Ailment super move. Play is a standard one on on...",
@@ -995,22 +1027,6 @@
         "url": "https://blog.adafruit.com/2026/12/04/what-animal-is-krampus-supposed-to-be-scientists-and-scholars-weigh-in/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
         "published": "2026-12-04T22:27:50+00:00"
-      },
-      {
-        "id": "8ca03dddd3a4",
-        "title": "GitHub commit history exposes 80,409 espionage commands from hackers",
-        "summary": "The Hacker News reports on an analysis from security firm Apiiro that found 80,409 espionage commands hidden in the commit history of public GitHub repositories. The commands came from Operation ShadowCloud, an attack cluster that targeted government agencies in Asia and Africa. It uses backdoors ca...",
-        "url": "https://blog.adafruit.com/2026/12/04/github-commit-history-exposes-80409-espionage-commands-from-hackers/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-04T22:19:41+00:00"
-      },
-      {
-        "id": "d0c09fca30e0",
-        "title": "Project Gutenberg is back online",
-        "summary": "Project Gutenberg&#8217;s website is running again after being offline, and the site says it will explain the delay in its next newsletter. The library collects public domain books as free ebooks. Titles include Mary Shelley&#8217;s Frankenstein and the complete works of Shakespeare. Readers can use...",
-        "url": "https://blog.adafruit.com/2026/12/04/project-gutenberg-is-back-online/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-04T22:16:28+00:00"
       },
       {
         "id": "a62db43556a5",
@@ -1445,6 +1461,14 @@
         "published": "2026-11-30T00:00:00+00:00"
       },
       {
+        "id": "d40577b88ebd",
+        "title": "Fluxpod Radio November 2026",
+        "summary": "This is your subscriber premium!",
+        "url": "https://fluxblog.substack.com/p/fluxpod-radio-november-2026",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-11-29T00:46:44+00:00"
+      },
+      {
         "id": "fcc0981df2d0",
         "title": "Exclusive premiere: Markus Guentner revisits classic album, 25 years later",
         "summary": "Markus Guentner's In Moll lives in the same timeless space as contemporaries Ulf Lohmann, Dettinger, and Wolfgang Voigt, all of whom defined the early-00s \"pop ambient\" sound with classic releases on Kompakt. 25 years down the line, Markus is revisiting his landmark work with both a reissue on Black...",
@@ -1501,12 +1525,12 @@
         "published": "2026-11-28T16:00:00+00:00"
       },
       {
-        "id": "7e4227590e83",
-        "title": "The best Black Friday deals on music software to shop right now",
-        "summary": "Despite everything, Black Friday is still a terrific time to stock up on music software and some of the best deals of the year on plug-ins. It's a perfect time for that hand-coded, human-crafted goodness. So let's help navigate to some of the best offers, plus tips on where to get started using them...",
-        "url": "https://cdm.link/the-best-black-friday-deals-on-music-software-to-shop-right-now/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-11-27T20:43:12+00:00"
+        "id": "57c92fd9535c",
+        "title": "Fluxblog 572: it’s Christmas music season, and I’m here to help",
+        "summary": "Including a revised version of my pop bop xmas playlist",
+        "url": "https://fluxblog.substack.com/p/fluxblog-572-its-christmas-music",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-11-27T17:53:24+00:00"
       },
       {
         "id": "4306fcac9f62",
@@ -1675,6 +1699,14 @@
         "url": "https://blogs.loc.gov/loc/2026/11/voices-of-the-early-americas-now-on-exhibit/",
         "source": "Timeless",
         "published": "2026-11-23T14:00:56+00:00"
+      },
+      {
+        "id": "69c966fbfaf1",
+        "title": "Fluxblog 571: 🎄🍸classy Christmas cocktail party🥂🎄",
+        "summary": "This year&#8217;s holiday playlist, plus new songs by Veronica Everheart, Miaw, and Orca",
+        "url": "https://fluxblog.substack.com/p/fluxblog-571-classy-christmas-cocktail",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-11-21T13:04:47+00:00"
       },
       {
         "id": "6481342c39db",
@@ -1957,6 +1989,14 @@
         "published": "2026-11-13T16:00:00+00:00"
       },
       {
+        "id": "4d8c515d4190",
+        "title": "Fluxblog 570: 1993 exoticness",
+        "summary": "Plus new songs by Christine and the Queens, Alba Akvama, Floating Action, and This Is the Kit",
+        "url": "https://fluxblog.substack.com/p/fluxblog-570-1993-exoticness",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-11-13T13:02:29+00:00"
+      },
+      {
         "id": "8de4f7241a1a",
         "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
         "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
@@ -2029,6 +2069,14 @@
         "published": "2026-11-08T07:33:41+00:00"
       },
       {
+        "id": "b17d0335cd2a",
+        "title": "Fluxblog 569: DISCO CELEBRATION!",
+        "summary": "Plus new songs by Fine, Atlas Sound, and Clinic",
+        "url": "https://fluxblog.substack.com/p/fluxblog-569-disco-celebration",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-11-05T23:56:30+00:00"
+      },
+      {
         "id": "6957cc03bed6",
         "title": "Teddy Roosevelt’s “Bullet” Speech",
         "summary": "Teddy Roosevelt was a sturdy sort, and nothing as trifling as a wee bullet wound was going to stop him from giving a speech. In 1912, he was shot in the chest by a would-be assassin while campaigning for a third presidential term in Milwaukee, Wisconsin. He was fortunate that the bullet hit the case...",
@@ -2085,12 +2133,28 @@
         "published": "2026-10-31T19:28:59+00:00"
       },
       {
+        "id": "17c733eefaab",
+        "title": "Fluxpod October 2026",
+        "summary": "This is your subscriber premium!",
+        "url": "https://fluxblog.substack.com/p/fluxpod-october-2026",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-10-31T10:47:20+00:00"
+      },
+      {
         "id": "ef1b073be159",
         "title": "Before Mountain Biking Became One of the Most Popular Recreational Sports, Adventurous Souls of the American West Had to Invent a Rugged Bike",
         "summary": "The origin story has two settings: In Colorado, a gang of riders had the tenacity to conquer a treacherous terrain, and in California, others had the technology to design the ideal ride",
         "url": "https://www.smithsonianmag.com/innovation/before-mountain-biking-became-popular-recreational-sports-adventurous-souls-american-west-invent-rugged-bike-180989645/",
         "source": "Innovation | smithsonianmag.com",
         "published": "2026-10-29T11:00:00+00:00"
+      },
+      {
+        "id": "e76a09d10b91",
+        "title": "Fluxblog 568: have you ever heard the Dunedin sound?",
+        "summary": "Plus 10 of my favorite songs from the year thus far",
+        "url": "https://fluxblog.substack.com/p/fluxblog-568-have-you-ever-heard",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-10-29T02:06:19+00:00"
       },
       {
         "id": "0f02da57c9c4",
@@ -2157,6 +2221,14 @@
         "published": "2026-10-23T12:55:00+00:00"
       },
       {
+        "id": "18d1443ae96b",
+        "title": "Fluxblog 567: DISCO INFERNO!",
+        "summary": "Plus new songs by Carly Rae Jepsen, Ugly (UK), and Ang&#232;le",
+        "url": "https://fluxblog.substack.com/p/fluxblog-567-disco-inferno",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-10-22T16:48:44+00:00"
+      },
+      {
         "id": "e479adf0d4d6",
         "title": "休園公告:受薔琵颱風影響，宜蘭園區明日(10/23)休園一天",
         "summary": "因薔琵颱風來襲，宜蘭縣政府已宣布10月23日全縣停止上班上課，本中心宜蘭園區配合休園一天，造成不便，敬請見諒！",
@@ -2173,12 +2245,12 @@
         "published": "2026-10-21T00:30:19+00:00"
       },
       {
-        "id": "a4ec4f94f3b1",
-        "title": "Ava Rasti – No One Knows How Wild The Wind Blows",
-        "summary": "Ava Rasti's search for home in a world where home can feel both deeply familiar and impossibly distant.\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/avarasti-wind/",
-        "source": "Ambientblog",
-        "published": "2026-10-19T10:48:12+00:00"
+        "id": "4cf1e155c778",
+        "title": "Fluxblog 566: A history of pop music in 33 playlists",
+        "summary": "A directory of playlists telling the story of pop, with deep dives into sub-genres and eras",
+        "url": "https://fluxblog.substack.com/p/fluxblog-566-a-history-of-pop-music",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-10-15T13:22:49+00:00"
       },
       {
         "id": "a9d49ec279b5",
@@ -2195,6 +2267,14 @@
         "url": "https://aseanplusjournal.com/2026/10/13/aseanweekly330/",
         "source": "ASEAN PLUS 南洋誌",
         "published": "2026-10-13T11:07:14+00:00"
+      },
+      {
+        "id": "f31e68e5c624",
+        "title": "Fluxblog 565: the original twee",
+        "summary": "Plus new songs by Kate Bollinger, Yukimi, Cute Door, and Spike F**k",
+        "url": "https://fluxblog.substack.com/p/fluxblog-565-the-original-twee",
+        "source": "Fluxblog: Music Blog",
+        "published": "2026-10-12T23:50:47+00:00"
       },
       {
         "id": "a482ac743c06",
