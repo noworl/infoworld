@@ -1,166 +1,198 @@
 {
-  "updated_at": "2026-12-22T11:17:23.314972+00:00",
+  "updated_at": "2026-12-22T19:04:58.773832+00:00",
   "categories": {
     "急(hr)": [
       {
-        "id": "3df96dd3caf7",
-        "title": "116年元旦升旗　國防聲響化為音樂、11業者展陳無人載具",
-        "summary": "（中央社記者王寶兒台北22日電）為讓全民聽見、看見守護台灣的力量，總統府今天預告，116年元旦升旗典禮首度將勇鷹高教機等25種國防裝備聲響、化為音樂，並展陳11家業者無人載具成果；正副總統也會親自發放春聯、紅包袋及總統府限定版乖乖，給參觀民眾。",
-        "url": "https://www.cna.com.tw/news/acul/202612220262.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T10:57:03+00:00"
-      },
-      {
-        "id": "4fe8a6e669f4",
-        "title": "中研院士王惠鈞獲選美國國家發明學院院士",
-        "summary": "（中央社記者張雄風台北22日電）中研院今天表示，中研院士王惠鈞近日獲選美國國家發明學院2026年新科院士，預定明年6月接受授證；王惠鈞長期投入核酸與蛋白質結構研究，研究成果備受國際肯定。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220255.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T10:28:48+00:00"
-      },
-      {
-        "id": "2cb4d94928a1",
-        "title": "桃機二航廈出境查驗系統異常　9分鐘恢復正常",
-        "summary": "（中央社記者吳睿騏桃園機場22日電）移民署國境事務大隊今天表示，桃園國際機場第二航廈今天下午出境查驗系統一度運作緩慢，部分旅客通關受影響，移民署立即啟動緊急備援系統，經應變處置，下午5時2分恢復正常。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220244.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T10:08:24+00:00"
-      },
-      {
-        "id": "d3a622f633d0",
-        "title": "25日由北而南轉冷、強度直逼寒流　27日中部以北探9度",
-        "summary": "（中央社記者張雄風台北22日電）氣象署表示，明天及24日持續回溫；25日耶誕節由北而南轉冷，強度有機會觸及寒流標準，27日最冷，中部以北、宜蘭低溫下探攝氏9至11度；26日北部、東北部2000公尺以上高山有望飄雪。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220234.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T09:54:03+00:00"
-      },
-      {
-        "id": "57bd6ed3dda8",
-        "title": "COVID-19疫苗接種限制放寬　確診後不用等3個月",
-        "summary": "（中央社記者陳婕翎台北22日電）疾管署今天宣布，12月29日起，取消COVID-19確診者應間隔3個月才能接種COVID-19新冠疫苗限制，改為確診者急性症狀緩解後，無須間隔特定時間，經醫師評估適宜即可接種疫苗。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220196.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:55:40+00:00"
-      },
-      {
-        "id": "ee2f73ce38fe",
-        "title": "勞動部：危險作業須先評估通報　116年元旦上路",
-        "summary": "（中央社記者張雄風台北22日電）為避免屋頂墜落、施工架倒塌、局限空間缺氧或中毒等職業災害，勞動部今天表示，危險作業風險評估及通報機制明年元旦正式上路，從事法定危險作業前，應先辦理風險評估，並向勞動檢查機構通報。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220195.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:52:38+00:00"
-      },
-      {
-        "id": "ab7a70f05fc8",
-        "title": "行憲紀念日及元旦連假　高鐵尖峰自由座恐等逾1小時",
-        "summary": "（中央社記者余曉涵台北22日電）行憲紀念日及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮，其中高鐵預計自由座在尖峰時段，等候時間可能長達1小時以上。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220191.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:30:29+00:00"
-      },
-      {
-        "id": "635324ed60cd",
-        "title": "茶改場推友善茶園　護山麻雀兼顧茶農收益",
-        "summary": "（中央社記者汪淑芬台北22日電）農業部茶改場於阿里山推動友善茶園，守護屬一級保育動物的山麻雀，導入特色茶加工技術，突破友善耕作後受病蟲害影響的生產限制，建立兼顧生態保育與茶農收益的永續經營模式。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220186.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:18:19+00:00"
-      },
-      {
-        "id": "a5442239b08a",
-        "title": "阿里山林鐵全新森里號列車亮相　2027年元旦起營運",
-        "summary": "（中央社記者黃國芳嘉義市22日電）農業部林保署阿里山林鐵及文資處今天發表全新森里號列車，並宣告森里號列車將於明年1月1日上線載客。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220182.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:10:10+00:00"
-      },
-      {
-        "id": "22675ca3a249",
-        "title": "不讓韓國MERS院內群聚重演　疾管署通函強化感染管制",
-        "summary": "（中央社記者陳婕翎台北22日電）新疆MERS疫情受關注，疾管署今天發布醫界通函，提醒加強疑似病例通報，採取適當感染管制措施，降低院內感染風險，避免重演曾在韓國發生的MERS院內感染群聚事件。",
-        "url": "https://www.cna.com.tw/news/ahel/202612220178.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-22T08:04:02+00:00"
-      },
-      {
-        "id": "f17bf63d9af7",
-        "title": "BRIDE OF FRANKENSTEIN 1935 COLORIZED",
-        "summary": "M.This item belongs to: movies/punkrockjukebox.This item has files of the following types: Archive BitTorrent, Item Tile, MPEG4, Metadata, Thumbnail, h.264 IA",
-        "url": "https://archive.org/details/bride-of-frankenstein-1935-colorized",
+        "id": "b85571734ec4",
+        "title": "LPH 1021 - Sky Music (1978-2021)",
+        "summary": "A genre-free mix of music..This item belongs to: audio/lucky-psychic-hut.This item has files of the following types: Archive BitTorrent, Columbia Peaks, Item Tile, JPEG, JPEG Thumb, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/lph1021",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T05:48:47+00:00"
+        "published": "2026-12-22T17:37:29+00:00"
       },
       {
-        "id": "7ee9f7cab344",
-        "title": "Delta Legends - Long Black Night",
-        "summary": "Delta Legends Long Black Night Recorded December 18, 2026 At WhatEverLand outside of Wynne, Arkansas Songs 1 Killing Floor 2 As The Years Go Passing By 3 All Your Love (I Miss Loving) 4 Long Black Night 5 Born In Chicago 6 These Blues 7 Messin' With The Kid 8 All Over Again \"Long Black Night\" and \"T...",
-        "url": "https://archive.org/details/long-black-night",
+        "id": "a379cea70c00",
+        "title": "WR 344 Lauers Bueroraker",
+        "summary": "Podcast.This item belongs to: audio/wrintde.This item has files of the following types: Archive BitTorrent, Columbia Peaks, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/wr-344-lauers-bueroraker",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T05:20:34+00:00"
+        "published": "2026-12-22T16:31:31+00:00"
       },
       {
-        "id": "cffb60109ec9",
-        "title": "DNA Lounge: Pinponpanpon: Ponmas (2026-12-20d)",
-        "summary": "Performing Live: PINPONPANPON With DJs: Technopagan Felys Boyprison Working Title Operating Systems closes out the year with PONMAS, a special Christmas edition of Pinponpanpon live at DNA Lounge. Returning to San Francisco for their third show with Operating Systems, Japanese idol group Pinponpanpo...",
-        "url": "https://archive.org/details/DNALOUNGE-2026-12-20d",
+        "id": "6ae65e4222ca",
+        "title": "Didine Canon 16 Millionnaire",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/didine-canon-16-millionnaire",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T05:09:25+00:00"
+        "published": "2026-12-22T15:56:01+00:00"
       },
       {
-        "id": "e105b418e4ac",
-        "title": "DNA Lounge: Batman Returns: Movie Screening + Dance Party (2026-12-20)",
-        "summary": "DNA Lounge & Cyberdelia present BATMAN RETURNS: MOVIE SCREENING + DANCE PARTY Movie screening at 8pm; dance party after! With DJ: Cole Grey Hosted by: MC Kingfish (Hubba Hubba Revue) Costume contest at 11pm! ...plus, the Hubba Hubba Revue Go-Go Catwomen! Join us for a screening of the best Christmas...",
-        "url": "https://archive.org/details/DNALOUNGE-2026-12-20",
+        "id": "4661e46b25f6",
+        "title": "MEKTOUB WEXXEṚ IYI",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/mektoub-wexxer-iyi",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T05:08:21+00:00"
+        "published": "2026-12-22T15:37:50+00:00"
       },
       {
-        "id": "17032eed6b32",
-        "title": "Kain - Revelaciones",
-        "summary": "Kain - Revelaciones PandaCD #12526 Tracklisting: 01 - Dogma 02 - Para Siempre 03 - Loco 04 - Sin Piedad 05 - Marionetas 06 - Quimera 07 - Requiem 08 - Falsas Promesas 09 - Cicatrices.This item belongs to: audio/pandacd-archive.This item has files of the following types: Archive BitTorrent, BitTorren...",
-        "url": "https://archive.org/details/pandacd-12526-revelaciones",
+        "id": "e98f126e010f",
+        "title": "MEKTOUB Cegeɛiyi D Teswiṛa M",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/mektoub-cegeeiyi-d-teswira-m",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T01:15:21+00:00"
+        "published": "2026-12-22T15:11:43+00:00"
       },
       {
-        "id": "e3e75e7259f9",
-        "title": "F. Steel - Vida",
-        "summary": "F. Steel - Vida PandaCD #12525 Tracklisting: 01 - Nocturnal 02 - Tiempo 03 - Matinal 04 - Trafiqueando 05 - Marcianos venusinos 06 - Café 07 - Albatros 08 - Obsesión 09 - Mediodía 10 - Síndrome bipolar 11 - Teléfono 12 - Impaciencia 13 - Lamento 14 - La tarde 15 - Los planes 16 - Sueños 17 - M....Th...",
-        "url": "https://archive.org/details/pandacd-12525-vida",
+        "id": "b0175ab77c61",
+        "title": "MEKTOUB WALAƔ KEM",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/mektoub-wala-kem",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T01:08:59+00:00"
+        "published": "2026-12-22T14:53:47+00:00"
       },
       {
-        "id": "9d945e551583",
-        "title": "DEP GOTTI - MEMENTO AUDERE SEMPER",
-        "summary": "DEP GOTTI - MEMENTO AUDERE SEMPER PandaCD #12524 Tracklisting: 01 - 01 - Vola lontano 02 - 02 - Bu gotti (Prod. Spizoul Sheezah) 03 - 03 - Egocentrici Feat. Sheezah(Prod. Spizoul Sheezah) 04 - 04 - Fino alla fine (Prod....This item belongs to: audio/pandacd-archive.This item has files of the followi...",
-        "url": "https://archive.org/details/pandacd-12524-memento-audere-semper",
+        "id": "0e7ec931bbd6",
+        "title": "Mektoub & Taous Arhab Qim Yidi",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/mektoub-taous-arhab-qim-yidi",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T01:00:28+00:00"
+        "published": "2026-12-22T14:40:38+00:00"
       },
       {
-        "id": "1208bc25f99c",
-        "title": "Christmas In Christmasville Chapter 3",
-        "summary": "Chapter 3 of a podfic of Christmas in Christmasville : a The Locked Tomb fanfic. It's a griddlehark Hallmark AU..This item belongs to: audio/folksoundomy_podfic.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
-        "url": "https://archive.org/details/christmas-in-christmasville-chapter-3",
+        "id": "a3ffb68535d3",
+        "title": "MEKTOUB LEƔ DEṚ N TAYRI",
+        "summary": ".This item belongs to: audio/folksoundomy_bargainbin.This item has files of the following types: Archive BitTorrent, Item Tile, Metadata, PNG, Spectrogram, VBR MP3",
+        "url": "https://archive.org/details/mektoub-le-der-n-tayri",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T00:57:26+00:00"
+        "published": "2026-12-22T14:24:08+00:00"
       },
       {
-        "id": "ef7bf86aea21",
-        "title": "AL Exec - Obsolet 2020",
-        "summary": "AL Exec - Obsolet 2020 PandaCD #12523 Tracklisting: 01 - AL Exec - Obsolet 2020 ( Demo2 ).This item belongs to: audio/pandacd-archive.This item has files of the following types: Archive BitTorrent, BitTorrent, Columbia Peaks, Flac, Item Tile, Metadata, PNG, Spectrogram, Text, VBR MP3",
-        "url": "https://archive.org/details/pandacd-12523-obsolet-2020",
+        "id": "a2aeb86d16d1",
+        "title": "SET AO VIVO PROJETO TBT DJ JANILSON NO PSITAS MARITUBA ( DEZEMBRO)",
+        "summary": "fg.This item belongs to: audio/folksoundomy_music_unsorted.This item has files of the following types: Archive BitTorrent, Metadata, ZIP",
+        "url": "https://archive.org/details/set-ao-vivo-projeto-tbt-dj-janilson-no-psitas-marituba-dezembro",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T00:55:39+00:00"
+        "published": "2026-12-22T14:18:19+00:00"
       },
       {
-        "id": "a689a1dba408",
-        "title": "Capitán Troner - SAN-DÍA",
-        "summary": "Capitán Troner - SAN-DÍA PandaCD #12522 Tracklisting: 01 - SAN-DÍA 02 - SAN-NOCHE.This item belongs to: audio/pandacd-archive.This item has files of the following types: Archive BitTorrent, BitTorrent, Columbia Peaks, Flac, Item Tile, JPEG, JPEG Thumb, Metadata, PNG, Spectrogram, Text, VBR MP3",
-        "url": "https://archive.org/details/pandacd-12522-san-dia",
+        "id": "6d9336506e10",
+        "title": "SET AO VIVO PROJETO TBT DJ JANILSON NA NOBRE HALL ( DEZEMBRO)",
+        "summary": "fg.This item belongs to: audio/folksoundomy_music_unsorted.This item has files of the following types: Archive BitTorrent, Metadata, ZIP",
+        "url": "https://archive.org/details/set-ao-vivo-projeto-tbt-dj-janilson-na-nobre-hall-dezembro",
         "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-22T00:52:14+00:00"
+        "published": "2026-12-22T14:16:36+00:00"
+      },
+      {
+        "id": "a8ee6b0ec757",
+        "title": "今彩539第115308期　頭獎3注中獎",
+        "summary": "（中央社台北22日電）今彩539第115308期開獎，中獎號碼22、06、36、07、38；派彩結果，頭獎3注中獎，每注獎金新台幣800萬元。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220309.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T14:10:49+00:00"
+      },
+      {
+        "id": "0ca44361db8f",
+        "title": "大樂透頭獎1億元1注獨得　獎落台北信義區",
+        "summary": "（中央社台北22日電）大樂透第115116期今晚開獎。中獎號碼為28、33、30、17、10、06，特別號35；派彩結果，頭獎1注獨得，獎金新台幣1億元。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220308.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T14:08:47+00:00"
+      },
+      {
+        "id": "512eb22bb9d0",
+        "title": "索馬利蘭「台灣醫學中心」工程期中會勘　盼促進醫療合作",
+        "summary": "（中央社記者李依璇約翰尼斯堡22日專電）索馬利蘭「台灣醫學中心」舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華主持，多位索國政府高階要員應邀出席，見證台索雙邊醫療合作新里程碑。",
+        "url": "https://www.cna.com.tw/news/aopl/202612220306.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T13:59:43+00:00"
+      },
+      {
+        "id": "2b4612e6af11",
+        "title": "談移工來源國政策　陳時中：東南亞首選不變",
+        "summary": "（中央社記者陳婕翎台北22日電）近期外籍家庭看護工與台灣雇主爭議頻傳，外界質疑有外力製造對立，為引進中國移工鋪路。行政院政委陳時中表示，不認為目前有這樣的操作，仍以東南亞幾個國家作為主要優先引進來源。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220297.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T13:19:19+00:00"
+      },
+      {
+        "id": "abf2ae897ecb",
+        "title": "居家醫療家庭醫師開意見書即可銜接長照　有望明年首季試辦",
+        "summary": "（中央社記者陳婕翎台北22日電）衛福部長石崇良今天表示，未來居家醫療家庭醫師開立醫師意見書後，即可免長照管理專員評估，縮短銜接時間，有望明年第1季啟動試辦，以參與居家醫療家庭醫師計畫個案為優先。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220296.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T13:16:17+00:00"
+      },
+      {
+        "id": "48512ee13dff",
+        "title": "大樂透第115116期開獎",
+        "summary": "（中央社台北22日電）大樂透第115116期今晚開獎。中獎號碼為28、33、30、17、10、06，特別號35。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220293.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T12:50:10+00:00"
+      },
+      {
+        "id": "86ac4b93cb3b",
+        "title": "賴總統：台灣成長津貼不同川普　馬英九任內出生也受惠",
+        "summary": "（中央社記者陳婕翎台北22日電）總統賴清德今天表示，台灣0到18歲成長津貼被很多人認為是學美國總統川普的政策，其實兩者並不相同，川普只顧其任內出生的孩子，但成長津貼可照顧至前總統馬英九任內出生的孩子。",
+        "url": "https://www.cna.com.tw/news/aipl/202612220292.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T12:47:08+00:00"
+      },
+      {
+        "id": "774605c0bca9",
+        "title": "今彩539第115308期開獎",
+        "summary": "（中央社台北22日電）今彩539第115308期開獎，中獎號碼22、06、36、07、38。3星彩中獎號碼461，4星彩中獎號碼3693。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220291.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T12:43:06+00:00"
+      },
+      {
+        "id": "74d7cfb50101",
+        "title": "紀蔚然編劇符宏征執導 「走入那良夜」描繪中年困境",
+        "summary": "（中央社記者趙靜瑜台北22日電）動見体2027年將推出舞台劇「走入那良夜」，由國家文藝獎得主紀蔚然編劇，符宏征執導，以犀利幽默的對白，描繪人生走過半百後，面對友情、愛情、家庭與事業的種種困境。",
+        "url": "https://www.cna.com.tw/news/acul/202612220284.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T12:09:50+00:00"
+      },
+      {
+        "id": "8fea76830d94",
+        "title": "趙坤郁登山失溫驟逝　國健署悼為台灣健康職場奠定基礎",
+        "summary": "（中央社記者陳婕翎台北22日電）前國健局副局長趙坤郁登山失溫驟逝，國健署今天晚間發文悼念，感念他為台灣民眾健康所留下的努力與貢獻，從早期菸害防制、健康職場輔導，為台灣職場健康促進奠定重要基礎。",
+        "url": "https://www.cna.com.tw/news/ahel/202612220280.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-22T11:51:42+00:00"
+      },
+      {
+        "id": "257d659a2153",
+        "title": "中華民國博物館學會｜第十七屆第二次會員大會圓滿落幕",
+        "summary": "中華民國博物館學會（以下簡稱學會）於115年12月20日假富邦A25園區—美亭（Mei Pavilion）舉辦 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151222/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-22T01:43:18+00:00"
+      },
+      {
+        "id": "3e2e67ea6846",
+        "title": "新北市立鶯歌陶瓷博物館：2026/12/18-2027/01/17【《未止之生/未盡之痕》王裔婷個展】",
+        "summary": "王裔婷的創作長期游移於生命與非生命、自然與人工、生成與留存之間。她著迷於古生物遺骸、化石與出土瞬間所帶來的視覺 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151221-3/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-21T08:08:32+00:00"
+      },
+      {
+        "id": "7094103d6f3d",
+        "title": "新北市立鶯歌陶瓷博物館：2026/12/27-2027/03/31【2027臺灣陶藝獎徵件簡章】",
+        "summary": "&#160; 壹、 宗旨： 為推廣臺灣陶藝文化，「臺灣陶藝獎」秉持「見證典範、創建未來、豐富當下」的精神設立三 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151221-2/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-21T08:01:48+00:00"
+      },
+      {
+        "id": "2a19f2dd9c3a",
+        "title": "新北市立鶯歌陶瓷博物館：2026/12/16-2027/04/16【2027全國兒少陶藝獎 徵件簡章】",
+        "summary": "壹、主旨： 透過主題性陶藝競賽推廣陶瓷藝術，鼓勵全國兒童及青少年學習陶藝創作，並設置「立體雕塑類」、「平面彩繪 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151221/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-21T07:55:59+00:00"
       },
       {
         "id": "a2c10d09933f",
@@ -219,6 +251,38 @@
         "published": "2026-12-18T04:00:12+00:00"
       },
       {
+        "id": "307e704d5295",
+        "title": "國立臺灣科學教育館：2026/11/7-2027/11/14【《想．玩：好奇球之旅》特展】",
+        "summary": "「想玩」是一種天性，反思我們的日常，是不是常將學習、工作與「玩心」分開了？ 隨著科技的發展，當人工智慧能減緩費 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151217-4/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-17T09:18:55+00:00"
+      },
+      {
+        "id": "e61b1ebac3c5",
+        "title": "國立故宮博物院北部院區：2026/9/11-2028/9/10【《匯流1950：新入藏文物風華》特展】",
+        "summary": "1950年，一批經歷跨海遷移的文物，抵達北溝山麓新建的庫房，開啟保存與延續的歷程。 隨著臺中霧峰北溝庫房興建完 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151217-3/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-17T09:05:45+00:00"
+      },
+      {
+        "id": "dc871129aa7e",
+        "title": "財團法人臺灣博物館文教基金會：2026/12/18【博物館ESG前瞻論壇：驅動文化永續影響力】",
+        "summary": "為促進博物館界與企業於ESG領域之跨域對話與合作，財團法人臺灣博物館文教基金會與財團法人台灣永續能源研究基金會 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151217-2/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-17T02:53:21+00:00"
+      },
+      {
+        "id": "18bb106c3f45",
+        "title": "佛光山佛陀紀念館全館：2026/12/25【「百轎雲集會佛館．與佛共慶耀人間」2026世界神明聯誼會】",
+        "summary": "&#160; 百頂神轎千家宮廟雲集 12/25世界神明聯誼會佛館盛大交流 一年一度的世界神明聯誼會即將在12月 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151217/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-17T02:24:29+00:00"
+      },
+      {
         "id": "144acc67f4e3",
         "title": "the future of music",
         "summary": "&#160; &#160;",
@@ -249,6 +313,22 @@
         "url": "https://www.musicofsound.co.nz/blog/nuzic-367",
         "source": "Music of Sound",
         "published": "2026-12-13T08:31:54+00:00"
+      },
+      {
+        "id": "65a3312714de",
+        "title": "臺南市美術館：2026/12/13【2028臺南藝術雙年展駐地藝術家計畫論壇】",
+        "summary": "2028臺南藝術雙年展駐地藝術家計畫論壇 2028 Tainan Art Biennale Engaging  [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1151209/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-09T06:00:03+00:00"
+      },
+      {
+        "id": "e99d1015821e",
+        "title": "【公告】個人博物館之友會費及相關權益調整（自116年1月1日起適用）",
+        "summary": "為鼓勵大眾親近博物館、拓展文化參與，並降低加入博物館之友的門檻，讓更多喜愛博物館的朋友加入及支持，本會自116 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1160101/",
+        "source": "最新消息 – 中華民國博物館學會",
+        "published": "2026-12-08T10:30:46+00:00"
       },
       {
         "id": "b5244c96d1c7",
@@ -451,6 +531,22 @@
         "published": "2026-07-31T21:55:25+00:00"
       },
       {
+        "id": "dd0293fd1172",
+        "title": "《歷史文物：國立歷史博物館館刊》329期",
+        "summary": "．作者：國立歷史博物館編 ．出版社：國立歷史博物館 ． 出版日期：2026年6月 ． ISSN：3134-69 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1150706-3/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2026-07-06T02:16:29+00:00"
+      },
+      {
+        "id": "dfda05e2ada7",
+        "title": "《歷史文物：國立歷史博物館館刊》328期",
+        "summary": "．作者：國立歷史博物館編 ．出版社：國立歷史博物館 ． 出版日期：2026年3月 ． ISSN：3134-69 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1150706-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2026-07-06T01:53:50+00:00"
+      },
+      {
         "id": "a15eaa1562c1",
         "title": "TWMC July 2026 Chart",
         "summary": "1. Fatoumata Diawara · Massa · Nø Førmat! [5] 2. Seu Jorge · The Other Side · Amor in Sound [1] 3. Tamikrest · Assikel · Glitterbeat [9] 4. Cocanha · Flame Folclòre · Bongo Joe [4] 5. Shye Ben Tzur, Jonny Greenwood and The Rajasthan Express · Ranjha · World Circuit / BMG [6] [&#8230;]",
@@ -475,6 +571,14 @@
         "published": "2026-04-30T19:49:37+00:00"
       },
       {
+        "id": "0d86fd235c81",
+        "title": "《新北市立鶯歌陶瓷博物館館刊》第14期",
+        "summary": "發行人：張啟文 出版社：新北市立鶯歌陶瓷博物館 出版日期：2026年3月 GPN：4811300025 網址： [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1150414-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2026-04-14T09:35:22+00:00"
+      },
+      {
         "id": "b4ed3cad8213",
         "title": "TWMC April 2026 Chart",
         "summary": "1. Souad Massi · Zagate · BackingTrack Production [-] 2. Neba Solo &#38; Benego Diakité · A Djinn and a Hunter Went Walking · Nonesuch [1] 3. Canzoniere Grecanico Salentino · Il Mito · Ponderosa Music [2] 4. Altın Gün · Garip · Glitterbeat [4] 5. Constantinople: Kiya Tabassian, Ablaye Cissoko, Patri...",
@@ -483,12 +587,60 @@
         "published": "2026-03-31T21:23:03+00:00"
       },
       {
+        "id": "7e98760661d9",
+        "title": "新北市立淡水古蹟博物館：《博物淡水 第17期》",
+        "summary": "出版單位： 新北市立淡水古蹟博物館 出版日期： 2025年12月 ISSN：2227-7714 線上閱覽：ht [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1150316-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2026-03-16T06:21:54+00:00"
+      },
+      {
         "id": "f7b386bda13d",
         "title": "科技×設計×文化-台灣設計研究院攜手頂尖團隊登場大阪世界博覽會",
         "summary": "TDRI攜手頂尖設計團隊打造 EXPO 2025 Osaka TECH WORLD 館沉浸式體驗圖一：開幕剪綵與TECH WORLD 館外觀2025 日本大阪世界博覽會（EXPO 2025 Osaka）TECH WORLD 館是臺灣向國際展示科技實力與未來生活想像的重要場域。台灣設計研究院（TDRI）受外貿協會委託負責TECH WORLD館「數位內容暨多媒體互動設計整合及製作」。TECH WORLD 館：串聯四大展區的沉浸式體驗圖二：入口區台灣晶片產業介紹影片2025 日本大阪世界博覽會（EXPO 2025 Osaka）TECH WORLD館以「科技×設計×文化」為核心，串聯入口區與生命劇場、...",
         "url": "https://tdritw.medium.com/%E7%A7%91%E6%8A%80-%E8%A8%AD%E8%A8%88-%E6%96%87%E5%8C%96-%E5%8F%B0%E7%81%A3%E8%A8%AD%E8%A8%88%E7%A0%94%E7%A9%B6%E9%99%A2%E6%94%9C%E6%89%8B%E9%A0%82%E5%B0%96%E5%9C%98%E9%9A%8A%E7%99%BB%E5%A0%B4%E5%A4%A7%E9%98%AA%E4%B8%96%E7%95%8C%E5%8D%9A%E8%A6%BD%E6%9C%83-5932be3136d0?source=rss-9e6fbf109c5b------2",
         "source": "Stories by 台灣設計研究院 on Medium",
         "published": "2026-01-05T07:47:02+00:00"
+      },
+      {
+        "id": "381ac2a273e4",
+        "title": "新北市立十三行博物館：《遺址十三》【第四期】",
+        "summary": "出版單位：新北市立十三行博物館 出版日期：2025年11月 ISSN：2958-0773 網址：https:/ [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1141226-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-12-26T06:59:33+00:00"
+      },
+      {
+        "id": "41985f054415",
+        "title": "《歷史文物：國立歷史博物館館刊》327期",
+        "summary": "&#160; ．作者：國立歷史博物館編輯委員會 ．出版社：國立歷史博物館 ． 出版日期：2025年12月 ．  [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1141204-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-12-04T09:39:30+00:00"
+      },
+      {
+        "id": "a41f62599703",
+        "title": "《歷史文物：國立歷史博物館館刊》326期",
+        "summary": "．作者：國立歷史博物館編輯委員會 ．出版社：國立歷史博物館 ． 出版日期：2025年9月 ． ISSN：045 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1140919-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-09-19T06:54:00+00:00"
+      },
+      {
+        "id": "45e4767a2274",
+        "title": "《新北市立鶯歌陶瓷博物館館刊》第12期",
+        "summary": "發行人：張啟文 出版社：新北市立鶯歌陶瓷博物館 出版日期：2025年3月 GPN：4811400007 網址： [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1140903-2/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-09-03T06:13:52+00:00"
+      },
+      {
+        "id": "b77b491f2205",
+        "title": "《歷史文物：國立歷史博物館館刊》325期",
+        "summary": "．作者：國立歷史博物館編輯委員會 ．出版社：國立歷史博物館 ． 出版日期：2025年6月 ． ISSN：045 [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1140612/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-06-12T10:05:56+00:00"
       },
       {
         "id": "81e262c3512a",
@@ -529,6 +681,14 @@
         "url": "https://www.flatblackandclassical.com/2025/02/tn-seshagopalam-vocal-sangeetha-pix.html",
         "source": "Flat, Black, and Classical:  Indian Classical Music on Vinyl and Cassette",
         "published": "2025-02-27T04:10:00+00:00"
+      },
+      {
+        "id": "9a35745cb4b9",
+        "title": "新北市立十三行博物館：《遺址十三》【第三期】",
+        "summary": "出版單位：新北市立十三行博物館 出版日期：2024年10月 ISSN：2958-0773 網址：https:/ [&#8230;]",
+        "url": "https://www.tmaroc.org.tw/1140211/",
+        "source": "新書介紹 – 中華民國博物館學會",
+        "published": "2025-02-11T09:37:47+00:00"
       },
       {
         "id": "946adec2f716",
@@ -645,6 +805,142 @@
     ],
     "破(day)": [
       {
+        "id": "10e05d83df61",
+        "title": "Vision is a free, one-stop shop for tracking and gesture recognition in Max",
+        "summary": "Faces, hands, full-body, body-parts, objects: Vision consolidates a bunch of tools for advanced computer imaging and analysis, for free, in Max, with complete native support tailored to both macOS and Windows. It's about time we got to do fun and creative stuff with AI again, and not just the creepy...",
+        "url": "https://cdm.link/vision-for-max/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-22T18:06:13+00:00"
+      },
+      {
+        "id": "f05e42b6e34e",
+        "title": "Unsexy, but amazing: evieve library just makes Max sound better, easily",
+        "summary": "What makes DSP special and alive for music is all in the details. So this \"unsexy,\" free library by Stkr / Pete Dowling was quietly one of the most significant sound updates this year. Signal smoothing, saturation, and precise filtering (including nonlinear modeling of Korg and Moog filters) don't m...",
+        "url": "https://cdm.link/evieve-library-for-max/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-22T17:49:36+00:00"
+      },
+      {
+        "id": "032528675f1d",
+        "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+        "summary": "Anne Trafton writes at MIT News that MIT engineers have built lipid nanoparticles that carry RNA into diseased muscle. It&#8217;s a possible treatment for Duchenne muscular dystrophy. The disease comes from a mutation in the dystrophin gene. The work is from the labs of Daniel Anderson and Robert La...",
+        "url": "https://blog.adafruit.com/2026/12/22/mit-engineers-new-nanoparticles-could-be-used-to-treat-muscular-dystrophy/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:50:44+00:00"
+      },
+      {
+        "id": "85ecad5ccfe3",
+        "title": "Shipping Alert: Adafruit Not Shipping Orders on Christmas Day December 25, 2026",
+        "summary": "&#160; 🎄Adafruit will not be shipping orders this Friday, December 25, 2026. Expedited orders placed after 11am ET Thursday December 24 will not go out until Monday December 28. 🪩Adafruit is also closed for New Years on Friday, January 1, 2027 Particularly around the holidays, pickup and delivery ti...",
+        "url": "https://blog.adafruit.com/2026/12/22/shipping-alert-adafruit-not-shipping-orders-on-christmas-day-december-25-2026/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:48:24+00:00"
+      },
+      {
+        "id": "68c8bdec9c75",
+        "title": "Epic Games is all in on AI, as long as it’s not training on Epic’s own work",
+        "summary": "Alfonso Maruccia at TechSpot reports that Epic Games has updated the terms of service for its games and tools. The new terms take effect on January 21, 2027. The license bars reverse-engineering, decompiling or modifying an Epic product to make something else. The terms also bar outside organization...",
+        "url": "https://blog.adafruit.com/2026/12/22/epic-games-is-all-in-on-ai-as-long-as-its-not-training-on-epics-own-work/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:42:55+00:00"
+      },
+      {
+        "id": "b52f4328ab62",
+        "title": "Comprehensive guide to spotting AI writing patterns",
+        "summary": "Pangram has published a list of words and phrases that show up far more often in AI-generated text than in writing by people. It&#8217;s grouped into nouns and verbs, verb forms, adjectives, adverbs and multi-word phrases. Familiar entries include delve, tapestry, testament, showcase, seamless and r...",
+        "url": "https://blog.adafruit.com/2026/12/22/comprehensive-guide-to-spotting-ai-writing-patterns/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:25:42+00:00"
+      },
+      {
+        "id": "15d52576d2d8",
+        "title": "A PCB gift box ornament for the Christmas tree",
+        "summary": "Open Electronics has published a PCB gift box ornament, a Christmas tree decoration where the circuit board is the decoration. It hangs on a branch and lights its LEDs one after another. The design starts from a vector image of a gift box. The image becomes a footprint in KiCad and the outline becom...",
+        "url": "https://blog.adafruit.com/2026/12/22/a-pcb-gift-box-ornament-for-the-christmas-tree/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:22:37+00:00"
+      },
+      {
+        "id": "0e46f2ef2c14",
+        "title": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5",
+        "summary": "Jean-Luc Aufranc writes on CNX Software about benchmark results from Manu Nicholas Jacob. He tested how large language models scale across the cores of a Raspberry Pi 5. He used his own open-source Python tool, llama-roofline, to run llama-bench with Qwen2.5 models. The tool measures two separate pa...",
+        "url": "https://blog.adafruit.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:17:22+00:00"
+      },
+      {
+        "id": "c50cb39a1b08",
+        "title": "The Celeste Classic Collection is now on the Adafruit Fruit Jam",
+        "summary": "Reddit user u/Pixelpunker has added support for the Adafruit Fruit Jam to the Celeste Classic Collection, posted in r/adafruit. Celeste Classic is the original PICO-8 version of Celeste. The Fruit Jam is a small computer built around the RP2350 chip. It has video and audio output and works as a mini...",
+        "url": "https://blog.adafruit.com/2026/12/22/the-celeste-classic-collection-is-now-on-the-adafruit-fruit-jam/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T16:00:44+00:00"
+      },
+      {
+        "id": "996b2c9891e5",
+        "title": "Built a web platform that uses the same audio system written for DIY ‘Groovetaur’, macropad, MIDI devices and an interactive music player",
+        "summary": "Reddit user u/groovehog-official has shared Groovehog, a web platform with several DIY instrument controllers. The controllers are built on Adafruit Feather and NeoKey hardware. They send musical events over a custom protocol, and a Web Audio player in the browser turns those events into sound. The ...",
+        "url": "https://blog.adafruit.com/2026/12/22/built-a-web-platform-that-uses-the-same-audio-system-written-for-diy-groovetaur-macropad-midi-devices-and-an-interactive-music-player/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T15:47:41+00:00"
+      },
+      {
+        "id": "c0b8c1636c85",
+        "title": "ICYMI: The Python on Microcontrollers Newsletter: MicroPython v1.30 Is Close, Python Developers Survey Results, PyCon US ’27 and More!",
+        "summary": "If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,340 subscribers worldwide! The next newsletter goes out M...",
+        "url": "https://blog.adafruit.com/2026/12/22/icymi-the-python-on-microcontrollers-newsletter-micropython-v1-30-is-close-python-developers-survey-results-pycon-us-27-and-more/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T15:20:47+00:00"
+      },
+      {
+        "id": "9d778a5f2e49",
+        "title": "Make Your Own Jingle Bells",
+        "summary": "What&#8217;s the holiday season without the sound of the holiday season? Learn how to make your own jingle bells from Max Randolph Studios on YouTube. In this video I&#8217;ll show you how to make your own DIY brass jingle bells utilizing simple tools you already have in your garage. It&#8217;s a gr...",
+        "url": "https://blog.adafruit.com/2026/12/22/make-your-own-jingle-bells/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-22T15:00:44+00:00"
+      },
+      {
+        "id": "3809b63afccf",
+        "title": "Bringing real-time security oversight to AI agents",
+        "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "source": "Google DeepMind",
+        "published": "2026-12-22T14:30:00+00:00"
+      },
+      {
+        "id": "6d39c075c120",
+        "title": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+        "summary": "London PalladiumThe script is bluer than Prince Charming’s blood and the double act’s comedy craft is still a dream come true, joined by Palladium perennials Julian Clary and Nigel HaversIf you’d told punk-comedy fans in the 1980s that this would happen – our snot-nosed heroes bestriding the mainstr...",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+        "source": "Stage | The Guardian",
+        "published": "2026-12-22T13:37:20+00:00"
+      },
+      {
+        "id": "9d49f46ffed3",
+        "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
+        "summary": "Scientists are testing whether genetic material in air and dust could provide forensic clues in crimes such as carjacking, robberies and more",
+        "url": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
+        "source": "Innovation | smithsonianmag.com",
+        "published": "2026-12-22T12:58:47+00:00"
+      },
+      {
+        "id": "74d7cfb50101",
+        "title": "紀蔚然編劇符宏征執導 「走入那良夜」描繪中年困境",
+        "summary": "（中央社記者趙靜瑜台北22日電）動見体2027年將推出舞台劇「走入那良夜」，由國家文藝獎得主紀蔚然編劇，符宏征執導，以犀利幽默的對白，描繪人生走過半百後，面對友情、愛情、家庭與事業的種種困境。",
+        "url": "https://www.cna.com.tw/news/acul/202612220284.aspx",
+        "source": "中央社即時新聞 文化新聞",
+        "published": "2026-12-22T12:09:50+00:00"
+      },
+      {
+        "id": "db754bbc3fae",
+        "title": "高第逝世百年特展登台  台灣剪黏藝術同步驚艷海外建築師",
+        "summary": "（中央社記者王寶兒台北22日電）「高第逝世百年特展」明天登台，民眾免飛西班牙就能透過沉浸光影感受聖家堂魅力。高第基金會副主席首度訪台，更驚喜發現台灣廟宇剪黏藝術與高第建築藝術的異曲同工之妙。",
+        "url": "https://www.cna.com.tw/news/acul/202612220279.aspx",
+        "source": "中央社即時新聞 文化新聞",
+        "published": "2026-12-22T11:49:40+00:00"
+      },
+      {
         "id": "3df96dd3caf7",
         "title": "116年元旦升旗典禮　國防聲響化為音樂、11業者展陳無人載具",
         "summary": "（中央社記者王寶兒台北22日電）為讓全民聽見、看見守護台灣的力量，總統府今天預告，116年元旦升旗典禮首度將勇鷹高教機等25種國防裝備聲響、化為音樂，並展陳11家業者無人載具成果；正副總統也會親自發放春聯、紅包袋及總統府限定版乖乖，給參觀民眾。",
@@ -691,86 +987,6 @@
         "url": "https://www.cna.com.tw/news/acul/202612220171.aspx",
         "source": "中央社即時新聞 文化新聞",
         "published": "2026-12-22T07:43:47+00:00"
-      },
-      {
-        "id": "1876973c57dd",
-        "title": "CircuitPython 11.0.1 Released!",
-        "summary": "From the GitHub release page: This is CircuitPython 11.0.1, a bugfix revision of CircuitPython, and is a new stable release. Highlights of changes since 11.0.0 PicoDVI display now available as board.DISPLAY on Adafruit Fruit Jam, Metro RP2350, and Feather RP2350. Mirrored display support in fourwire...",
-        "url": "https://blog.adafruit.com/2026/12/21/circuitpython-11-0-1-released/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-22T00:35:00+00:00"
-      },
-      {
-        "id": "3ea2224b3f59",
-        "title": "Rome: Rise and Fall is a new C64 strategy game",
-        "summary": "Windigo Productions has released Rome: Rise and Fall, a strategy game for the Commodore 64. The player conquers the Mediterranean and unites it under the Roman Empire. The player takes provinces and manages them, raises armies and builds fleets. Battles play out on a tactical map. A joystick is the ...",
-        "url": "https://blog.adafruit.com/2026/12/21/rome-rise-and-fall-is-a-new-c64-strategy-game/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T22:30:51+00:00"
-      },
-      {
-        "id": "ae27f53e77c1",
-        "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
-        "summary": "Kishalaya Kundu, writing for TechSpot, reports that Nvidia wants to rent its AI accelerators to data centers instead of selling them. The price is about $5 per GPU-hour. The report comes from unnamed sources cited by Bloomberg. Nvidia would keep the first $5 per GPU-hour. The data center would keep ...",
-        "url": "https://blog.adafruit.com/2026/12/21/nvidia-wants-to-rent-out-ai-gpus-for-5-per-hour-to-curb-chip-smuggling-to-china/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T22:27:18+00:00"
-      },
-      {
-        "id": "843c3c744a35",
-        "title": "Free the firmware",
-        "summary": "FreeTheFirmware.org is an organized effort to reverse-engineer firmware that ships as a binary under a free software license, such as the GNU GPL. The license already grants the freedom to study, change and share the program. The project wants source code people can read and work on. The free licens...",
-        "url": "https://blog.adafruit.com/2026/12/21/free-the-firmware/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T22:09:12+00:00"
-      },
-      {
-        "id": "19049e98c7a7",
-        "title": "The Ursid meteor shower peak and a Christmas supermoon",
-        "summary": "Adam Kovac, writing for Scientific American, covers the Ursid meteor shower and a full moon on Christmas Eve. The Ursids peak on the night of December 22. Viewing is best after sunset, and the shower brings up to 10 meteors an hour. The shower takes its name from Ursa Minor, the constellation the me...",
-        "url": "https://blog.adafruit.com/2026/12/21/the-ursid-meteor-shower-peak-and-a-christmas-supermoon/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:55:16+00:00"
-      },
-      {
-        "id": "32c4669d9c46",
-        "title": "Camera lens changes shape to adjust focus",
-        "summary": "Aaron Beckendorf writes on Hackaday about a camera lens from Snappiness that focuses the way a human eye does. A camera lens normally shifts glass elements closer to or further from the sensor. The eye instead changes the shape of a lens behind the cornea. A ring of muscle around that lens pulls it ...",
-        "url": "https://blog.adafruit.com/2026/12/21/camera-lens-changes-shape-to-adjust-focus/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:50:33+00:00"
-      },
-      {
-        "id": "a74ad8408e3a",
-        "title": "Christmas smells like cinnamon and there’s a scientific reason why",
-        "summary": "Nicole Audrey Spector has written up the science of why cinnamon smells like the holidays for Popular Science. Cinnamon is a category of spices, with four main types including Ceylon, cassia and Saigon. They all share cinnamaldehyde, the compound behind the flavor and the warm tingle in the nose. Ru...",
-        "url": "https://blog.adafruit.com/2026/12/21/christmas-smells-like-cinnamon-and-theres-a-scientific-reason-why/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:45:31+00:00"
-      },
-      {
-        "id": "9e6ea57a203f",
-        "title": "Darling gets more of the older macOS games running on Linux plus MacPaint 1.0",
-        "summary": "Michael Larabel of Phoronix has written up the latest progress on Darling, an open-source translation layer that runs macOS software on Linux. It works much like Wine does for Windows programs. Darling maps macOS calls onto Linux ones, so the application runs directly on Linux. The newest work runs ...",
-        "url": "https://blog.adafruit.com/2026/12/21/darling-gets-more-of-the-older-macos-games-running-on-linux-plus-macpaint-1-0/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:37:11+00:00"
-      },
-      {
-        "id": "23391b43f662",
-        "title": "Nova Raid – an 8-bit arcade shooter written in Odin with raylib",
-        "summary": "Sebastian Korotkiewicz has released Nova Raid, an 8-bit arcade shooter written in Odin with the raylib game library. The game generates its sprites, scenery, lettering and sound effects at startup. Waves of enemies descend toward the player&#8217;s ship, and the player has to clear them before they ...",
-        "url": "https://blog.adafruit.com/2026/12/21/nova-raid-an-8-bit-arcade-shooter-written-in-odin-with-raylib/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:30:53+00:00"
-      },
-      {
-        "id": "558856f4e4e0",
-        "title": "A web browser from scratch, in 6000 lines of C",
-        "summary": "Satish Singh has released Santra, an experimental web browser written in C with SDL2 and published on GitHub. It reads HTML, applies a subset of CSS, and draws text and boxes in a desktop window. Santra handles inline and linked stylesheets, along with tag, class and ID selectors. Layout covers text...",
-        "url": "https://blog.adafruit.com/2026/12/21/a-web-browser-from-scratch-in-6000-lines-of-c/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-21T21:23:44+00:00"
       },
       {
         "id": "1bc49f988cea",
@@ -877,6 +1093,14 @@
         "published": "2026-12-21T05:20:26+00:00"
       },
       {
+        "id": "4aee22162578",
+        "title": "机器人正式“占领”互联网，近六成网络请求来自机器人",
+        "summary": "（来源：麻省理工科技评论）互联网越来越热闹了，上网却成了一件越来越孤独的事。这并非错觉，因为最近，在互联网上，机器人的活跃程度真的超过了人类。近日，美国互联网基础设施公司&nbsp;Cloudflare&nbsp;发布了最新一期互联网年度报告，这正是其中最引人注目的发现。如果你看过音乐流媒体平台 Spotify 的年度听歌报告，大概就能理解这份报告的趣味所在。只不过，这一次被盘点的，是全球网民一年来的上网记录。作为全球最大的内容分发网络（CDN）运营商之一，Cloudflare 连接着世界各地的网站与用户，这让它能从一个独特的视角，观察到全世界的人都在网上看些什么。“我们的业务遍布全球，约有五...",
+        "url": "https://www.mittrchina.com/news/detail/17421",
+        "source": "MIT 科技评论 - 本周热榜",
+        "published": "2026-12-21T05:16:15+00:00"
+      },
+      {
         "id": "ed36ff7f056a",
         "title": "Meta 推出開放權重模型 Muse Glimmer 1.5，單張遊戲顯示卡就能在本地執行",
         "summary": "Meta 於 2026 年 12 月 18 日發表開放權重模型 Muse Glimmer 1.5，主打可在單張 [&#8230;]",
@@ -891,6 +1115,22 @@
         "url": "https://www.openbook.org.tw/article/p-100468",
         "source": "Openbook閱讀誌 - 關注閱讀、出版與文化公共性的非營利媒體",
         "published": "2026-12-21T02:00:00+00:00"
+      },
+      {
+        "id": "0459a34573ae",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+        "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "source": "Claude Blog",
+        "published": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "id": "69df667bff88",
+        "title": "Getting the most out of Opus 5.6",
+        "summary": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+        "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+        "source": "Claude Blog",
+        "published": "2026-12-21T00:00:00+00:00"
       },
       {
         "id": "40f9635e5ef4",
@@ -973,14 +1213,6 @@
         "published": "2026-12-20T08:59:45+00:00"
       },
       {
-        "id": "1225b679167a",
-        "title": "桃園龍潭永福宮門神復位　重現一甲子彩繪風華",
-        "summary": "（中央社記者吳睿騏桃園20日電）龍潭永福宮今天舉行門神復位儀式，桃園市副市長蘇俊賓出席活動表示，歷經約1年的修復，1967年彩繪名師張劍光作品重現風貌，以修舊如舊的方式讓門神重現風華，得以持續流傳。",
-        "url": "https://www.cna.com.tw/news/acul/202612200095.aspx",
-        "source": "中央社即時新聞 文化新聞",
-        "published": "2026-12-20T08:22:11+00:00"
-      },
-      {
         "id": "9c1ec5f9befd",
         "title": "七大千禧年数学难题或仅剩三道，OpenAI称证明了BSD猜想",
         "summary": "2026 岁末，OpenAI 不出意外地又给数学界带来了一些意外消息。北京时间 12 月 20 日上午，OpenAI 首席执行官萨姆·奥特曼（Sam Altman）在社交平台 X 上分享了一篇长达 896 页的数学论文。在这篇署名为 OpenAI 的论文中，研究团队宣称证明了有理数域上所有椭圆曲线的 BSD 秩猜想（Birch and Swinnerton-Dyer Rank Conjecture）。（来源：X）如果你对这个略显拗口的名字感到陌生，那么它的另一个身份或许要熟悉得多：世界七大千禧年数学难题之一。2000 年，美国克雷数学研究所公布了七大千禧年数学难题，每道题悬赏 100 万美元。...",
@@ -1029,14 +1261,6 @@
         "published": "2026-12-19T10:39:15+00:00"
       },
       {
-        "id": "cc4a127837f9",
-        "title": "陳偉殷出書談挫折與堅持　全力支持自己的孩子打球",
-        "summary": "（中央社記者邱祖胤台北19日電）已退役的旅美職棒球星陳偉殷今天在台北「博客來書店」舉行個人新書發表會，他並暢談職業生涯中的無助與堅持，也談到支持孩子打球的心路歷程。",
-        "url": "https://www.cna.com.tw/news/acul/202612190147.aspx",
-        "source": "中央社即時新聞 文化新聞",
-        "published": "2026-12-19T09:28:08+00:00"
-      },
-      {
         "id": "1e27ceadf1a0",
         "title": "前Gemini核心研究员创业：培养真实心脏和肝脏组织，让AI学会预测药物反应",
         "summary": "如果一种新药还没有在人类身上做过任何临床试验，AI 能否提前预测，服用这种药物后，人的心脏会不会跳得更快，肝脏会不会受到损伤？甚至，同一种药物用在不同的人身上，又会产生怎样的差异？在美国纽约的一座自动化实验室里，研究人员正在批量培养来自不同供体的人体心脏和肝脏组织。这些组织除了被用来测试药物，还有一个特殊的用途：为 AI 提供训练数据。近日，这座实验室背后的初创公司 Polyphron 宣布完成约 8,200 万美元 A 轮融资，由Oak HC/FT 领投，Interlagos 和Paradigm 等机构参投。距离其今年 9 月宣布完成 2,000 万美元种子轮融资仅过去三个月，公司累计融资额...",
@@ -1059,14 +1283,6 @@
         "url": "https://www.glt.org.tw/?p=14617",
         "source": "牯嶺街小劇場 Guling Street Avant-garde Theatre",
         "published": "2026-12-19T06:37:30+00:00"
-      },
-      {
-        "id": "2dc46f53f71d",
-        "title": "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成",
-        "summary": "当地时间 12 月 18 日，谷歌 DeepMind 正式发布全新大模型 Gemini Helium。在独立评测机构 Artificial Analysis 最新公布的综合评测 Intelligence Index v5.1 中，Helium 以 55 分的成绩追平 Claude Opus 5.5，超过 GPT-6.2 Sol 的 54 分。更值得关注的是，取得相同的综合评分，Helium 平均完成一项测试任务仅需 3.8 美元，而 Claude Opus 5.5 需要 11.99 美元，前者的成本仅为后者的 32%。在编程、科学研究以及日常办公等多项评测中，Helium 也取得了明显进展。其...",
-        "url": "https://www.mittrchina.com/news/detail/17407",
-        "source": "MIT 科技评论 - 本周热榜",
-        "published": "2026-12-19T03:40:08+00:00"
       },
       {
         "id": "9ebc6bb98324",
@@ -1357,14 +1573,6 @@
         "published": "2026-12-17T00:00:00+00:00"
       },
       {
-        "id": "5e8cb868ba56",
-        "title": "How T-Mobile uses Claude to reimagine the customer experience",
-        "summary": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
-        "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-        "source": "Claude Blog",
-        "published": "2026-12-17T00:00:00+00:00"
-      },
-      {
         "id": "d94a12298dcb",
         "title": "Off with their heads! On with the roller skates! It’s Alice in Wonderland amped up to 11",
         "summary": "Royal Festival Hall, LondonCirque Alice, a wild version of Lewis Carroll’s fantasy, comes with orchestral bangers – but the joy is in its quieter momentsThis family-friendly circus show is like Britain’s Got Talent meets the Classic FM Hall of Fame, all wrapped up in a Lewis Carroll-themed package. ...",
@@ -1421,14 +1629,6 @@
         "published": "2026-12-16T09:00:43+00:00"
       },
       {
-        "id": "26eea699f097",
-        "title": "The play that changed my life: ‘Our Sycamore Gap mystery made me braver’",
-        "summary": "A whodunnit about the beloved tree’s felling, staged by the inclusive Hackney Shed company, provided an invaluable boost of confidence I joined Hackney Shed, an inclusive theatre company in east London, in 2019. My family had seen a flyer for it and, because I was diagnosed with autism, they thought...",
-        "url": "https://www.theguardian.com/stage/2026/dec/16/the-play-that-changed-my-life-al-smith-sycamore-gap-hackney-shed-neurodiverse",
-        "source": "Stage | The Guardian",
-        "published": "2026-12-16T05:00:29+00:00"
-      },
-      {
         "id": "6848d622c87e",
         "title": "閱讀通信 vol.411》臺灣文學的外譯之旅",
         "summary": "你有想過臺灣文學是如何被介紹到不同國家的嗎？在國外出版社正式簽約以前，就有學者與譯者為推廣臺灣文學而努力，比如摘錄現有的臺灣文學作品，製作成一本又一本的譯本。這樣一來，若有國外的出版社或學者有興趣翻譯或研究，就有大概的方向可以參考。 不過，即使同樣是翻成英文，給美國跟英國讀者的譯文，也得隨兩地的英文用法而有所調整。如果翻譯的是臺灣早年的文章，還得確認當時的語境。而臺灣文學中不同族群的書寫…",
@@ -1451,22 +1651,6 @@
         "url": "https://humanityisland.nccu.edu.tw/philip-tseng_a/",
         "source": "人文．島嶼",
         "published": "2026-12-16T00:30:25+00:00"
-      },
-      {
-        "id": "d3f150cd1d29",
-        "title": "Rethinking Claude Code best practices",
-        "summary": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
-        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-        "source": "Claude Blog",
-        "published": "2026-12-16T00:00:00+00:00"
-      },
-      {
-        "id": "dd7d73741d1f",
-        "title": "Fluxblog 575: time to catch up on 2026 music...all of it",
-        "summary": "The 2026 Fluxblog Survey Mix is here!",
-        "url": "https://fluxblog.substack.com/p/fluxblog-575-time-to-catch-up-on",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-15T19:27:10+00:00"
       },
       {
         "id": "28c4acb2d87c",
@@ -1581,14 +1765,6 @@
         "published": "2026-12-11T21:15:49+00:00"
       },
       {
-        "id": "0361579fdf18",
-        "title": "Fluxblog 574: Michael, D’Angelo, and Fred",
-        "summary": "A few more 2026 songs before the survey playlist comes along...",
-        "url": "https://fluxblog.substack.com/p/fluxblog-574-michael-dangelo-and",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-11T14:15:38+00:00"
-      },
-      {
         "id": "8c2e0c16c783",
         "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
         "summary": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.\nThe ...",
@@ -1637,36 +1813,12 @@
         "published": "2026-12-10T02:00:00+00:00"
       },
       {
-        "id": "2b63d57366f0",
-        "title": "Try your Google AI Ultra plan in eligible coding agents",
-        "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "source": "Google DeepMind",
-        "published": "2026-12-09T22:30:00+00:00"
-      },
-      {
-        "id": "39690f203bc3",
-        "title": "Otherworldly undulating winds in Sinevibes Drift plug-in — free",
-        "summary": "The winds of the Lorenz attractors are blowing again. Drift is a gorgeous, evolving wind turbulence simulator made into a fine-tuned audio effect. And Sinevibes is giving it away for free on macOS, Windows, and Linux.\nThe post Otherworldly undulating winds in Sinevibes Drift plug-in &#8212; free app...",
-        "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-12-09T21:56:54+00:00"
-      },
-      {
         "id": "405a537eccd7",
         "title": "Dolly and “9 to 5” Join the National Film Registry (Along with 24 Others)",
         "summary": "Dolly Parton's iconic film \"9 to 5,\" anchored by her title song, helps headline the 2026 class of the Library's National Film Registry, sharing marquee space with \"There Will Be Blood,\" \"Stand By Me,\" \"Finding Nemo,\" \"The Avengers\" and \"When We Were Kings,\" the electric documentary about Muhammad Al...",
         "url": "https://blogs.loc.gov/loc/2026/12/dolly-and-9-to-5-join-the-national-film-registry-along-with-24-others/",
         "source": "Timeless",
         "published": "2026-12-09T14:25:30+00:00"
-      },
-      {
-        "id": "128535cfa966",
-        "title": "Take a meditative trip with Pooja B’s solo debut — and listen to her on diversity",
-        "summary": "There's something to be said for music for cats and cats on synthesizers. You know those moments when a cat walks in front of your computer or appears in your lap? Nur Ich Kann Mich Selbst Retten can do that for your mind. The debut from artist and community leader Pooja B is a pitch-perfect collect...",
-        "url": "https://cdm.link/pooja-b-solo-debut/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-12-09T12:39:41+00:00"
       },
       {
         "id": "cb88b9011f9c",
@@ -1765,14 +1917,6 @@
         "published": "2026-12-09T02:00:41+00:00"
       },
       {
-        "id": "508d152867aa",
-        "title": "Fluxblog 573: 20 of my top favorite songs from 2026",
-        "summary": "I don&#8217;t really do ranked lists, but...",
-        "url": "https://fluxblog.substack.com/p/fluxblog-573-20-of-my-top-favorite",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-08T01:11:20+00:00"
-      },
-      {
         "id": "312bda1cfa8f",
         "title": "印尼國家圖書館致贈國圖文化繪本 促進臺印閱讀與文化交流",
         "summary": "印尼國家圖書館致贈國圖文化繪本 促進臺印閱讀與文化交流,為促進國際閱讀文化交流，印尼國家圖書館（National Library of Indonesia）兒童服務部門館員 Fitriana Ramadhani 及 Primadhita Tunjung Wulan 應邀來臺參與「2026臺灣閱讀節」...",
@@ -1869,22 +2013,6 @@
         "published": "2026-11-30T18:43:04+00:00"
       },
       {
-        "id": "d40577b88ebd",
-        "title": "Fluxpod Radio November 2026",
-        "summary": "This is your subscriber premium!",
-        "url": "https://fluxblog.substack.com/p/fluxpod-radio-november-2026",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-29T00:46:44+00:00"
-      },
-      {
-        "id": "57c92fd9535c",
-        "title": "Fluxblog 572: it’s Christmas music season, and I’m here to help",
-        "summary": "Including a revised version of my pop bop xmas playlist",
-        "url": "https://fluxblog.substack.com/p/fluxblog-572-its-christmas-music",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-27T17:53:24+00:00"
-      },
-      {
         "id": "4306fcac9f62",
         "title": "Looking for a Gift for a Curious Kid? These Ten STEM Toys Make Engineering Fun",
         "summary": "A team of students and faculty at Purdue University released their annual gift guide, featuring a range of toys and books that foster creativity and provide hands-on education",
@@ -1955,14 +2083,6 @@
         "url": "https://blogs.loc.gov/loc/2026/11/voices-of-the-early-americas-now-on-exhibit/",
         "source": "Timeless",
         "published": "2026-11-23T14:00:56+00:00"
-      },
-      {
-        "id": "69c966fbfaf1",
-        "title": "Fluxblog 571: 🎄🍸classy Christmas cocktail party🥂🎄",
-        "summary": "This year&#8217;s holiday playlist, plus new songs by Veronica Everheart, Miaw, and Orca",
-        "url": "https://fluxblog.substack.com/p/fluxblog-571-classy-christmas-cocktail",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-21T13:04:47+00:00"
       },
       {
         "id": "8d97a4caded6",
@@ -2069,14 +2189,6 @@
         "published": "2026-11-14T08:37:05+00:00"
       },
       {
-        "id": "4d8c515d4190",
-        "title": "Fluxblog 570: 1993 exoticness",
-        "summary": "Plus new songs by Christine and the Queens, Alba Akvama, Floating Action, and This Is the Kit",
-        "url": "https://fluxblog.substack.com/p/fluxblog-570-1993-exoticness",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-13T13:02:29+00:00"
-      },
-      {
         "id": "8de4f7241a1a",
         "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
         "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
@@ -2125,14 +2237,6 @@
         "published": "2026-11-08T07:33:41+00:00"
       },
       {
-        "id": "b17d0335cd2a",
-        "title": "Fluxblog 569: DISCO CELEBRATION!",
-        "summary": "Plus new songs by Fine, Atlas Sound, and Clinic",
-        "url": "https://fluxblog.substack.com/p/fluxblog-569-disco-celebration",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-05T23:56:30+00:00"
-      },
-      {
         "id": "66863c0f9ae3",
         "title": "Liminal State: October 2026 overview",
         "summary": "Liminal State overview for October 2026\n--- published on Ambientblog ---",
@@ -2165,28 +2269,12 @@
         "published": "2026-10-31T19:28:59+00:00"
       },
       {
-        "id": "17c733eefaab",
-        "title": "Fluxpod October 2026",
-        "summary": "This is your subscriber premium!",
-        "url": "https://fluxblog.substack.com/p/fluxpod-october-2026",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-10-31T10:47:20+00:00"
-      },
-      {
         "id": "ef1b073be159",
         "title": "Before Mountain Biking Became One of the Most Popular Recreational Sports, Adventurous Souls of the American West Had to Invent a Rugged Bike",
         "summary": "The origin story has two settings: In Colorado, a gang of riders had the tenacity to conquer a treacherous terrain, and in California, others had the technology to design the ideal ride",
         "url": "https://www.smithsonianmag.com/innovation/before-mountain-biking-became-popular-recreational-sports-adventurous-souls-american-west-invent-rugged-bike-180989645/",
         "source": "Innovation | smithsonianmag.com",
         "published": "2026-10-29T11:00:00+00:00"
-      },
-      {
-        "id": "e76a09d10b91",
-        "title": "Fluxblog 568: have you ever heard the Dunedin sound?",
-        "summary": "Plus 10 of my favorite songs from the year thus far",
-        "url": "https://fluxblog.substack.com/p/fluxblog-568-have-you-ever-heard",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-10-29T02:06:19+00:00"
       },
       {
         "id": "75a4f83c5a6c",
