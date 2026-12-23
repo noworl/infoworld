@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-23T14:49:20.754569+00:00",
+  "updated_at": "2026-12-23T20:32:41.068772+00:00",
   "categories": {
     "急(hr)": [
+      {
+        "id": "5eaf91cdc098",
+        "title": "消保會議通過　修正泡水車分級定義、增電動車規範",
+        "summary": "（中央社記者賴于榛台北23日電）行政院副院長鄭麗君今天主持行政院消費者保護會議，會中通過「中古汽車買賣定型化契約應記載及不得記載事項」修正草案，除增訂電動汽車相關資訊揭露義務，也修正汽車泡水事故分級定義，改以是否超過機油尺、引擎蓋等作為分級標準。",
+        "url": "https://www.cna.com.tw/news/ahel/202612230360.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-23T14:32:31+00:00"
+      },
+      {
+        "id": "eb711397d078",
+        "title": "今彩539第115309期　頭獎2注中獎",
+        "summary": "（中央社台北23日電）今彩539第115309期開獎，中獎號碼36、16、12、32、37；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。",
+        "url": "https://www.cna.com.tw/news/ahel/202612230352.aspx",
+        "source": "中央社即時新聞 生活醫藥",
+        "published": "2026-12-23T14:04:14+00:00"
+      },
       {
         "id": "44e267c8c772",
         "title": "今彩539第115309期開獎",
@@ -83,28 +99,12 @@
         "published": "2026-12-23T09:59:40+00:00"
       },
       {
-        "id": "e95eaff87988",
-        "title": "耶誕節起降溫　27日中部以北低溫下探9度",
-        "summary": "（中央社記者張雄風台北23日電）氣象署表示，明天各地白天仍然溫暖舒適，25日耶誕節開始降溫，強度直逼寒流等級，由北而南逐漸轉冷，預估27日清晨最冷，中部以北、東北部低溫下探攝氏9至11度。",
-        "url": "https://www.cna.com.tw/news/ahel/202612230273.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-23T09:41:19+00:00"
-      },
-      {
         "id": "7624421d1381",
         "title": "Metro Bandcamp Ltd Discography",
         "summary": "Bandcamp Latest Release 261223:  Various Artists - Mission to Zion Contained Releases (2) Various Artists - Mission to Zion Various Artists - Sudan Of Yesterday: Cassette Excursions 1972-1984.This item belongs to: audio/discography-archive.This item has files of the following types: Archive BitTorre...",
         "url": "https://archive.org/details/metro-bandcamp-ltd-discography",
         "source": "Internet Archive - Collection: folksoundomy",
         "published": "2026-12-23T09:40:51+00:00"
-      },
-      {
-        "id": "1eda33f9efc0",
-        "title": "知名服飾關懷偏鄉弱勢　3年在台捐逾3.7萬件發熱衣",
-        "summary": "（中央社記者汪淑芬台北23日電）知名服飾品牌UNIQLO於2024年啟動全球送暖行動，今年持續捐贈1萬2000件吸濕發熱衣，給台灣偏鄉長者及弱勢兒少，累計3年捐出超過3萬7000件，為弱勢族群送上溫暖。",
-        "url": "https://www.cna.com.tw/news/ahel/202612230256.aspx",
-        "source": "中央社即時新聞 生活醫藥",
-        "published": "2026-12-23T09:22:41+00:00"
       },
       {
         "id": "e3a2af4fde55",
@@ -805,6 +805,22 @@
     ],
     "破(day)": [
       {
+        "id": "303f1d053cb9",
+        "title": "The enchanting world of the Muro Box MIDI-controlled music box",
+        "summary": "As musicians reignite their passion for electroacoustic sounds and \"acoustic synthesis,\" here's a fine-crafted classic placed under MIDI control. The Muro Box N40 is an instrument combining two music box mechanisms for a 40-note range, all with MIDI control -- complete with DIN and USB-C ports. It's...",
+        "url": "https://cdm.link/muro-box-midi-controlled-music-box/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-23T15:46:48+00:00"
+      },
+      {
+        "id": "8039c6429979",
+        "title": "How to Make Your Christmas Stockings Glow",
+        "summary": "Got the itch for an easy, high impact last minute project? SAME! If you&#8217;ve got any EL wire or nOOds hanging around you can add a little extra personality to your Christmas stockings! Check out the EL wire build here and the embroidering with nOOds guide here.",
+        "url": "https://blog.adafruit.com/2026/12/23/how-to-make-your-christmas-stockings-glow/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-23T15:00:24+00:00"
+      },
+      {
         "id": "ed444833c035",
         "title": "The Python on Microcontrollers Newsletter: subscribe for free",
         "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, a...",
@@ -1027,14 +1043,6 @@
         "url": "https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
         "published": "2026-12-22T21:18:53+00:00"
-      },
-      {
-        "id": "242cf47d9e8d",
-        "title": "osci-motion lets you ‘animate anything’ on your oscilloscope",
-        "summary": "James H Ball, the developer of osci-render and sosci, has released osci-motion. It&#8217;s a standalone application for making animated visuals and music videos that play on an oscilloscope. Synthtopia covered the release. The software turns animated scenes into stereo audio signals that draw the im...",
-        "url": "https://blog.adafruit.com/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-22T20:28:42+00:00"
       },
       {
         "id": "a46e36318a6a",
@@ -1773,14 +1781,6 @@
         "published": "2026-12-16T00:30:25+00:00"
       },
       {
-        "id": "dd7d73741d1f",
-        "title": "Fluxblog 575: time to catch up on 2026 music...all of it",
-        "summary": "The 2026 Fluxblog Survey Mix is here!",
-        "url": "https://fluxblog.substack.com/p/fluxblog-575-time-to-catch-up-on",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-15T19:27:10+00:00"
-      },
-      {
         "id": "28c4acb2d87c",
         "title": "Lyria 4: Evolving music generation into co-production",
         "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
@@ -1877,22 +1877,6 @@
         "published": "2026-12-11T21:15:49+00:00"
       },
       {
-        "id": "0361579fdf18",
-        "title": "Fluxblog 574: Michael, D’Angelo, and Fred",
-        "summary": "A few more 2026 songs before the survey playlist comes along...",
-        "url": "https://fluxblog.substack.com/p/fluxblog-574-michael-dangelo-and",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-11T14:15:38+00:00"
-      },
-      {
-        "id": "8c2e0c16c783",
-        "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
-        "summary": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.\nThe ...",
-        "url": "https://cdm.link/remembering-la-monte-young/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-12-10T16:33:17+00:00"
-      },
-      {
         "id": "6694e2fceccf",
         "title": "2026.12.10 哈薩克國家科學院訪團蒞館參訪",
         "summary": "2026.12.10 哈薩克國家科學院訪團蒞館參訪,2026年12月10日下午，哈薩克國家科學院顧問Nurlan Kenzheakhmet與國際交流主管Altynay Kaliyeva訪團一行，由外交部亞非司中亞科同仁陪同下，蒞臨本館參訪交流。本館國際合作組、知服組、特藏組及漢學交流組同仁，陪同訪團...",
@@ -1947,14 +1931,6 @@
         "url": "https://humanityisland.nccu.edu.tw/chihhungwang_a/",
         "source": "人文．島嶼",
         "published": "2026-12-09T02:00:41+00:00"
-      },
-      {
-        "id": "508d152867aa",
-        "title": "Fluxblog 573: 20 of my top favorite songs from 2026",
-        "summary": "I don&#8217;t really do ranked lists, but...",
-        "url": "https://fluxblog.substack.com/p/fluxblog-573-20-of-my-top-favorite",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-12-08T01:11:20+00:00"
       },
       {
         "id": "3add3b9d6fb3",
@@ -2045,22 +2021,6 @@
         "published": "2026-11-30T18:43:04+00:00"
       },
       {
-        "id": "d40577b88ebd",
-        "title": "Fluxpod Radio November 2026",
-        "summary": "This is your subscriber premium!",
-        "url": "https://fluxblog.substack.com/p/fluxpod-radio-november-2026",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-29T00:46:44+00:00"
-      },
-      {
-        "id": "57c92fd9535c",
-        "title": "Fluxblog 572: it’s Christmas music season, and I’m here to help",
-        "summary": "Including a revised version of my pop bop xmas playlist",
-        "url": "https://fluxblog.substack.com/p/fluxblog-572-its-christmas-music",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-27T17:53:24+00:00"
-      },
-      {
         "id": "4306fcac9f62",
         "title": "Looking for a Gift for a Curious Kid? These Ten STEM Toys Make Engineering Fun",
         "summary": "A team of students and faculty at Purdue University released their annual gift guide, featuring a range of toys and books that foster creativity and provide hands-on education",
@@ -2131,14 +2091,6 @@
         "url": "https://blogs.loc.gov/loc/2026/11/voices-of-the-early-americas-now-on-exhibit/",
         "source": "Timeless",
         "published": "2026-11-23T14:00:56+00:00"
-      },
-      {
-        "id": "69c966fbfaf1",
-        "title": "Fluxblog 571: 🎄🍸classy Christmas cocktail party🥂🎄",
-        "summary": "This year&#8217;s holiday playlist, plus new songs by Veronica Everheart, Miaw, and Orca",
-        "url": "https://fluxblog.substack.com/p/fluxblog-571-classy-christmas-cocktail",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-21T13:04:47+00:00"
       },
       {
         "id": "8d97a4caded6",
@@ -2245,14 +2197,6 @@
         "published": "2026-11-14T08:37:05+00:00"
       },
       {
-        "id": "4d8c515d4190",
-        "title": "Fluxblog 570: 1993 exoticness",
-        "summary": "Plus new songs by Christine and the Queens, Alba Akvama, Floating Action, and This Is the Kit",
-        "url": "https://fluxblog.substack.com/p/fluxblog-570-1993-exoticness",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-13T13:02:29+00:00"
-      },
-      {
         "id": "8de4f7241a1a",
         "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
         "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
@@ -2301,14 +2245,6 @@
         "published": "2026-11-08T07:33:41+00:00"
       },
       {
-        "id": "b17d0335cd2a",
-        "title": "Fluxblog 569: DISCO CELEBRATION!",
-        "summary": "Plus new songs by Fine, Atlas Sound, and Clinic",
-        "url": "https://fluxblog.substack.com/p/fluxblog-569-disco-celebration",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-11-05T23:56:30+00:00"
-      },
-      {
         "id": "66863c0f9ae3",
         "title": "Liminal State: October 2026 overview",
         "summary": "Liminal State overview for October 2026\n--- published on Ambientblog ---",
@@ -2341,28 +2277,12 @@
         "published": "2026-10-31T19:28:59+00:00"
       },
       {
-        "id": "17c733eefaab",
-        "title": "Fluxpod October 2026",
-        "summary": "This is your subscriber premium!",
-        "url": "https://fluxblog.substack.com/p/fluxpod-october-2026",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-10-31T10:47:20+00:00"
-      },
-      {
         "id": "ef1b073be159",
         "title": "Before Mountain Biking Became One of the Most Popular Recreational Sports, Adventurous Souls of the American West Had to Invent a Rugged Bike",
         "summary": "The origin story has two settings: In Colorado, a gang of riders had the tenacity to conquer a treacherous terrain, and in California, others had the technology to design the ideal ride",
         "url": "https://www.smithsonianmag.com/innovation/before-mountain-biking-became-popular-recreational-sports-adventurous-souls-american-west-invent-rugged-bike-180989645/",
         "source": "Innovation | smithsonianmag.com",
         "published": "2026-10-29T11:00:00+00:00"
-      },
-      {
-        "id": "e76a09d10b91",
-        "title": "Fluxblog 568: have you ever heard the Dunedin sound?",
-        "summary": "Plus 10 of my favorite songs from the year thus far",
-        "url": "https://fluxblog.substack.com/p/fluxblog-568-have-you-ever-heard",
-        "source": "Fluxblog: Music Blog",
-        "published": "2026-10-29T02:06:19+00:00"
       },
       {
         "id": "75a4f83c5a6c",
@@ -2542,6 +2462,14 @@
       }
     ],
     "序(month)": [
+      {
+        "id": "efc4e8e5fab6",
+        "title": "Keeping the EPA’s Public Record Online: Introducing EPA Archive Search",
+        "summary": "The EPA plans to remove online records; the Internet Archive has preserved this valuable scientific and public-interest content and made it available via the Wayback Machine. The new EPA Archive [&#8230;]\nThe post Keeping the EPA’s Public Record Online: Introducing EPA Archive Search first appeared ...",
+        "url": "https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/",
+        "source": "Internet Archive Blogs",
+        "published": "2026-12-23T16:26:41+00:00"
+      },
       {
         "id": "2a636140b6df",
         "title": "「詩意尼泊爾：四季與節慶」巡迴音樂會圓滿落幕，廣受好評",
@@ -2757,14 +2685,6 @@
         "url": "https://www.tandfonline.com/doi/full/10.1080/17459737.2026.2724493?af=R",
         "source": "tandf: Journal of Mathematics and Music: Table of Contents",
         "published": "2026-11-13T06:51:25+00:00"
-      },
-      {
-        "id": "3023924dc6a9",
-        "title": "Preserving 30 Years of Salon Journalism",
-        "summary": "When Salon launched in 1995, the web was still finding its voice. One of the first major publications born on the internet, Salon helped define a new kind of digital [&#8230;]\nThe post Preserving 30 Years of Salon Journalism first appeared on Internet Archive Blogs.",
-        "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
-        "source": "Internet Archive Blogs",
-        "published": "2026-11-12T16:55:50+00:00"
       },
       {
         "id": "7f6a3b88a536",
