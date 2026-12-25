@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T17:35:41.908235+00:00",
+  "updated_at": "2026-12-25T22:42:19.918268+00:00",
   "categories": {
     "急(hr)": [
+      {
+        "id": "561e5f6b169e",
+        "title": "В НОМЕР 25.12 - ..... СТЫД 240",
+        "summary": "З Н А Т Ь.... П О М Н И Т Ь... 4 З Н А Т Ь.... П О М Н И Т Ь... 3 З Н А Т Ь.... П О М Н И Т Ь... 2 З Н А Т Ь.... П О М Н И Т Ь... 1 Согласно нормам международного права, незаконными признаются пр?....This item belongs to: audio/studiosimsim.This item has files of the following types: Archive BitTorr...",
+        "url": "https://archive.org/details/100-240-v-nomer",
+        "source": "Internet Archive - Collection: folksoundomy",
+        "published": "2026-12-25T18:49:43+00:00"
+      },
       {
         "id": "02f3be8cd5f0",
         "title": "大樂透第115117期　頭獎槓龜",
@@ -169,14 +177,6 @@
         "url": "https://archive.org/details/pandacd-12560-drum-n-fem",
         "source": "Internet Archive - Collection: folksoundomy",
         "published": "2026-12-24T23:15:28+00:00"
-      },
-      {
-        "id": "016c80592c58",
-        "title": "ATAJO - En vivo en La Plaza de Los Héroes",
-        "summary": "ATAJO - En vivo en La Plaza de Los Héroes PandaCD #12559 Tracklisting: 01 - Intro (Corrido Mazateco) / Yo Soñe 02 - De Satélite a la Pérez 03 - Regalame 04 - Que la D.E.A. No me Vea 05 - Tiempo 06 - Aparapita 07 - Canto & Percusión I 08 - Canto & Percusión II 09 - Canto & Percusión III 10 - M....Thi...",
-        "url": "https://archive.org/details/pandacd-12559-en-vivo-en-la-plaza-de-los-heroes",
-        "source": "Internet Archive - Collection: folksoundomy",
-        "published": "2026-12-24T23:06:33+00:00"
       },
       {
         "id": "b3d49f24eec0",
@@ -805,6 +805,30 @@
     ],
     "破(day)": [
       {
+        "id": "3459186d4914",
+        "title": "Speldosa, music box plugin by Klevgrand and Wintergatan, is free now",
+        "summary": "This week's music box theme continues: Klevgrand is giving away its exquisite and sophisticated music box instrument, created with Swedish artist Wintergatan from a real instrument.\nThe post Speldosa, music box plugin by Klevgrand and Wintergatan, is free now appeared first on CDM Create Digital Mus...",
+        "url": "https://cdm.link/klevgrand-wintergatan-music-box-free/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-25T22:20:38+00:00"
+      },
+      {
+        "id": "96ba69e8e0bd",
+        "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+        "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, a...",
+        "url": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-25T22:15:00+00:00"
+      },
+      {
+        "id": "118300af7fe4",
+        "title": "Build Some Circuit Playground Christmas Trees",
+        "summary": "In this project we&#8217;ll use a Circuit Playground Express to light up a 3D print Christmas tree. The 10x on-board NeoPixels are perfect for lighting up all sorts of decorations and props. Our custom designed geometric Christmas tree is hollow with a thin walled shell. This allows internal light t...",
+        "url": "https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-25T21:00:44+00:00"
+      },
+      {
         "id": "1ac776c51e84",
         "title": "Free: add the sounds of Santa’s Music Box to your Ableton Live library",
         "summary": "Brian Funk's thoughtful Ableton Live giveaways have been an annual holiday tradition for many years running. Having just sung the praises of music boxes, here you get the chime-y sounds of Santa's Music Box to enjoy for some sparkle the whole year round.\nThe post Free: add the sounds of Santa&#8217;...",
@@ -1195,22 +1219,6 @@
         "url": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
         "published": "2026-12-22T21:59:08+00:00"
-      },
-      {
-        "id": "aed7dd158c38",
-        "title": "Farey fractions create beautiful fractal images",
-        "summary": "Manon Bischoff writes at Scientific American about Farey sequences and the fractals that come out of them. A Farey sequence lists the reduced fractions from 0 to 1 in order, with the denominators go up to n. Farey addition, also called the freshman sum, adds the numerators and the denominators. Each...",
-        "url": "https://blog.adafruit.com/2026/12/22/farey-fractions-create-beautiful-fractal-images/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-22T21:51:31+00:00"
-      },
-      {
-        "id": "67730818efc9",
-        "title": "Open City: a 2.5D open-city game on the ESP32-S3",
-        "summary": "David has written Open City, an open-city action game for a Seeed Studio XIAO ESP32-S3 handheld, posted on Hackster. The player walks through the city and climbs into parked cars or pulls drivers out of traffic. Then he drives through the streets and tries to escape the police. The world is drawn in...",
-        "url": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-22T21:44:34+00:00"
       },
       {
         "id": "a46e36318a6a",
@@ -1667,14 +1675,6 @@
         "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
         "source": "Claude Blog",
         "published": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "id": "52768ab643ed",
-        "title": "On FBK’s new release, the techno sound of endurance",
-        "summary": "Resistance is a funny thing in music. For whatever politics and substance we wrap around the tracks with text or context or the larger act of being, the riddle in the production is how to encode the message in the sound. FBK's latest techno outing simply exudes resistance, defiance, and survival.\nTh...",
-        "url": "https://cdm.link/fbk-defiance/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-12-17T18:53:13+00:00"
       },
       {
         "id": "26ad02279719",
