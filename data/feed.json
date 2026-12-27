@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:34:16.326457+00:00",
+  "updated_at": "2026-12-27T23:41:50.450897+00:00",
   "categories": {
     "急(hr)": [
       {
@@ -805,6 +805,14 @@
     ],
     "破(day)": [
       {
+        "id": "4bbc6330ccf5",
+        "title": "Celebrate with a Personal New Years Eve Ball Drop",
+        "summary": "This project is a scale replica of the Time Square Ball. It features a 180mm (7 inch) 3D printed geodesic sphere that is illuminated with NeoPixel LEDs. The ball is supported by a 2020 aluminum extrusion and suspended via a pulley and linear rail. A continuous servo turns and unwinds a rope tied to ...",
+        "url": "https://blog.adafruit.com/2026/12/27/celebrate-with-a-personal-new-years-eve-ball-drop/",
+        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
+        "published": "2026-12-27T21:00:14+00:00"
+      },
+      {
         "id": "f9cfd0b11a8f",
         "title": "Congratulations, it’s DOOM on a pregnancy test",
         "summary": "Aaron Christophel runs DOOM on a digital pregnancy test, and he shows it in a video on his YouTube channel. The test is a consumer device with a small display. The game is the shooter from 1993. Christophel put the firmware and the source code for the port on GitHub. He reverse engineers small gadge...",
@@ -1163,14 +1171,6 @@
         "url": "https://www.openbook.org.tw/article/p-100491",
         "source": "Openbook閱讀誌 - 關注閱讀、出版與文化公共性的非營利媒體",
         "published": "2026-12-24T07:00:00+00:00"
-      },
-      {
-        "id": "eb36b88f6512",
-        "title": "From the mail bag…",
-        "summary": "From the mail bag! &#8230;Thanks for making great products, and fantastic libraries, programming it was wonderful! Also fell in love with your RP2040 SCORPIO board &#8230;the built in 5V level converters let me interface with my multi channel 5V Fet board for external lights amazingly simple! Keep m...",
-        "url": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
-        "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-24T06:30:24+00:00"
       },
       {
         "id": "47a5a8e51c88",
@@ -1573,14 +1573,6 @@
         "published": "2026-12-20T16:00:00+00:00"
       },
       {
-        "id": "800ab91880b7",
-        "title": "Winter Solstice 8 (Mix)",
-        "summary": "My 2-hour mix-collage contribution to the 8th edition of Concertzender Nederland's Winter Solstice ambient night. \n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/wintersolstice8/",
-        "source": "Ambientblog",
-        "published": "2026-12-20T11:18:47+00:00"
-      },
-      {
         "id": "1f10158c3497",
         "title": "Muse「興趣」分享對話摘要，串聯 Instagram、Facebook 個人化廣告",
         "summary": "Meta 為個人 AI Agent 新推出「興趣」，是一項自行選擇是否啟用的全新連接器，可讓 Muse 與 M [&#8230;]",
@@ -1853,14 +1845,6 @@
         "published": "2026-12-15T15:00:00+00:00"
       },
       {
-        "id": "86284d4a4e24",
-        "title": "Aaron M. Logan – Placid Drive",
-        "summary": "Aaron M. Logan's Drive presents a mysterious combination of neo-classical and ambient compositions,  combining organic and electronic sounds -  the whole structured as a palindromic composition.\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/placiddrive/",
-        "source": "Ambientblog",
-        "published": "2026-12-14T18:50:03+00:00"
-      },
-      {
         "id": "8fd3422003d4",
         "title": "「移／錯現場・行街睇戲：澳門文化治理下的非常規劇場」 《澳門移動式：非常規劇場地誌》新書座談（台北場）",
         "summary": "&#160; 澳門腹地不大，表演藝術卻無處不在；多年來因為「正規劇場」僧多粥少，演出團隊紛紛散落在街道巷弄、替 [&#8230;]",
@@ -1891,14 +1875,6 @@
         "url": "https://www.ncl.edu.tw/XMDoc/Cont?XsmSId=0Q035492423427467657&SId=0Q347621027145268946",
         "source": "國家圖書館",
         "published": "2026-12-12T16:00:00+00:00"
-      },
-      {
-        "id": "db6e3dadf177",
-        "title": "Liminal State – November 2026 overview",
-        "summary": "An overview of the Liminal State broadcasts in November\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/liminalstate-november/",
-        "source": "Ambientblog",
-        "published": "2026-12-10T15:47:22+00:00"
       },
       {
         "id": "ba5c9541b88d",
@@ -1947,14 +1923,6 @@
         "url": "https://www.ncfta.gov.tw/News_Content.aspx?n=5178&s=266296",
         "source": "國立傳統藝術中心官網中文版傳藝新聞",
         "published": "2026-12-07T03:30:00+00:00"
-      },
-      {
-        "id": "c5ea953353ea",
-        "title": "DreamScenes – December 2026",
-        "summary": "\"Lunar Reflections\" - DreamScenes for December 2026\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/dreamscenes-december-2026/",
-        "source": "Ambientblog",
-        "published": "2026-12-06T21:55:00+00:00"
       },
       {
         "id": "86de5b25001a",
@@ -2013,14 +1981,6 @@
         "published": "2026-11-30T22:37:23+00:00"
       },
       {
-        "id": "c263d2c36a4c",
-        "title": "Andrew Heath – Collected Light Patterns",
-        "summary": "Light-hearted but not light-weighted: Andrew Heath's Collected Light Patterns \n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/collectedlightpatterns/",
-        "source": "Ambientblog",
-        "published": "2026-11-30T18:43:04+00:00"
-      },
-      {
         "id": "4306fcac9f62",
         "title": "Looking for a Gift for a Curious Kid? These Ten STEM Toys Make Engineering Fun",
         "summary": "A team of students and faculty at Purdue University released their annual gift guide, featuring a range of toys and books that foster creativity and provide hands-on education",
@@ -2077,14 +2037,6 @@
         "published": "2026-11-24T19:43:13+00:00"
       },
       {
-        "id": "c69493a1591f",
-        "title": "Matteo Sedda – Rooms",
-        "summary": "Ambient Jazz for trumpet and live electronics, by Italian artist Matteo Sedda.\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/sedda-rooms/",
-        "source": "Ambientblog",
-        "published": "2026-11-24T18:02:25+00:00"
-      },
-      {
         "id": "3515833ded30",
         "title": "Voices of the Early Americas, Now on Exhibit",
         "summary": "“Voices of the Early Americas,” the Library’s new permanent gallery in the Jefferson Building, draws heavily on the Jay I. Kislak Collection of the Archaeology and History of the Early Americas and is complemented by other rare books, maps, photographs and modern poetry from across the Library. It's...",
@@ -2099,14 +2051,6 @@
         "url": "https://www.smithsonianmag.com/innovation/dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species-180989899/",
         "source": "Innovation | smithsonianmag.com",
         "published": "2026-11-20T13:30:00+00:00"
-      },
-      {
-        "id": "a8f19ffa0b40",
-        "title": "Barrett Marshall – New Heaven Tears",
-        "summary": "Ambient with a subtle orchestral touch: Barrett Marshall's New Heaven Tears\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/new-heaven-tears/",
-        "source": "Ambientblog",
-        "published": "2026-11-19T18:51:56+00:00"
       },
       {
         "id": "722762fdebb0",
@@ -2189,14 +2133,6 @@
         "published": "2026-11-15T16:00:00+00:00"
       },
       {
-        "id": "fb0c22ca4064",
-        "title": "Pietro Zollo – Surface Tension",
-        "summary": "Textures, harmonies and timbres shift almost imperceptibly over time: Pietro Zollo's Surface Tension.\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/surfacetension/",
-        "source": "Ambientblog",
-        "published": "2026-11-14T08:37:05+00:00"
-      },
-      {
         "id": "8de4f7241a1a",
         "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
         "summary": "现已辞职的英伟达CEO黄仁勋此前一直支持美国继续对华销售芯片。",
@@ -2229,28 +2165,12 @@
         "published": "2026-11-11T02:30:17+00:00"
       },
       {
-        "id": "9e18060331ea",
-        "title": "Haarvöl – Overflowed Shelters",
-        "summary": "The uncomfortable unanaesthesia of Haarvöl's 'Overflowed Shelters'.\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/overflowedshelters/",
-        "source": "Ambientblog",
-        "published": "2026-11-09T08:33:37+00:00"
-      },
-      {
         "id": "54e072dff782",
         "title": "[東南亞週報332] 越南與丹麥建立全面戰略夥伴關係、星修法加重跨境煙霾污染罰則最高可罰逾5億台幣、美企看好泰國投資前景盼加速美泰貿易協定談判",
         "summary": "[東南亞週報332] 越南與丹麥建立全面戰略夥伴關係、星修法加重跨境煙霾污染罰則最高可罰逾5億台幣、美企看好泰 [&#8230;]",
         "url": "https://aseanplusjournal.com/2026/11/08/aseanweekly332/",
         "source": "ASEAN PLUS 南洋誌",
         "published": "2026-11-08T07:33:41+00:00"
-      },
-      {
-        "id": "66863c0f9ae3",
-        "title": "Liminal State: October 2026 overview",
-        "summary": "Liminal State overview for October 2026\n--- published on Ambientblog ---",
-        "url": "https://www.ambientblog.net/liminalstate-oct26/",
-        "source": "Ambientblog",
-        "published": "2026-11-04T07:32:09+00:00"
       },
       {
         "id": "db0938ace950",
