@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:10:55.620144+00:00",
+  "updated_at": "2026-12-29T00:54:53.988130+00:00",
   "categories": {
     "急(hr)": [
       {
@@ -805,84 +805,92 @@
     ],
     "破(day)": [
       {
-        "id": "f4fc8ee60a27",
-        "title": "Status display and power light for the NVIDIA DGX Spark",
-        "summary": "Todd Dailey has published SparkESP32 on GitHub, a status display and power light for the NVIDIA DGX Spark. The recommended build uses an ESP32-C6 board with an AMOLED screen. Other TFT and e-paper boards work as well. The screen shows CPU, GPU and memory load with temperature and power draw. A large...",
-        "url": "https://blog.adafruit.com/2026/12/28/status-display-and-power-light-for-the-nvidia-dgx-spark/",
+        "id": "4f2961f9468b",
+        "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
+        "summary": "Tangerino has released mpBASIC, a sandboxed BASIC interpreter for MicroPython, in a discussion thread in the MicroPython repository on GitHub. It&#8217;s packaged as a native .mpy module, compiled C code that&#8217;s loaded at run time and imported like a regular Python module. The module can be cop...",
+        "url": "https://blog.adafruit.com/2026/12/28/mpbasic-a-sandboxed-basic-interpreter-for-micropython/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T16:06:28+00:00"
+        "published": "2026-12-28T22:33:10+00:00"
       },
       {
-        "id": "7b6665b8dc3f",
-        "title": "The Roman Space Telescope’s Orion Nebula image is a gift that keeps on giving",
-        "summary": "Phil Plait, writing for Scientific American, looks at NASA&#8217;s new Nancy Grace Roman Space Telescope image of the Orion Nebula. The nebula is a star-forming gas cloud about 1,250 light-years from Earth. It&#8217;s the closest place to us where massive stars are born. To the eye it&#8217;s the mi...",
-        "url": "https://blog.adafruit.com/2026/12/28/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
+        "id": "208204d2c72b",
+        "title": "Which employer did Guido van Rossum like the most?",
+        "summary": "CultRepo has published a 58 second video asking which employer Python creator Guido van Rossum liked the most, Google, Dropbox or Microsoft. C++ creator Bjarne Stroustrup takes the guess. The clip comes from the channel&#8217;s Friendship Quiz, where one well known language designer is asked questio...",
+        "url": "https://blog.adafruit.com/2026/12/28/which-employer-did-guido-van-rossum-like-the-most/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T16:01:12+00:00"
+        "published": "2026-12-28T22:22:26+00:00"
       },
       {
-        "id": "8485151641e6",
-        "title": "A Christmas tree illuminated by quantum physics",
-        "summary": "Researchers from the International Iberian Nanotechnology Laboratory, Empa, TU Dresden and the Max Planck Institute of Microstructure Physics have built a Christmas tree out of a single molecule. It&#8217;s called Christmascene, and it&#8217;s made of 39 carbon atoms. The molecule is about one nanom...",
-        "url": "https://blog.adafruit.com/2026/12/28/a-christmas-tree-illuminated-by-quantum-physics/",
+        "id": "c1749a017574",
+        "title": "Using e-Paper lookup tables (LUTs)",
+        "summary": "Larry Bank has published a look at e-Paper lookup tables (LUTs) on his blog. LUTs are the bit patterns stored inside display controllers that move the charged particles in a pixel. A LUT holds patterns and repeat counts that turn image data into a series of electric field pushes. Two bits set each p...",
+        "url": "https://blog.adafruit.com/2026/12/28/using-e-paper-lookup-tables-luts/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:55:49+00:00"
+        "published": "2026-12-28T21:58:15+00:00"
       },
       {
-        "id": "4ca9751f998c",
-        "title": "A Universal programmer for the Bus Pirate",
-        "summary": "Forum user smdprutser built the Universal Programmer, an add-on board for the Bus Pirate that reads and tests chips in a ZIF socket. The Bus Pirate firmware drives it with a new &#8220;up&#8221; command in SPI mode. The board provides 32 flexible IO pins through SPI IO expanders. The IO voltage is s...",
-        "url": "https://blog.adafruit.com/2026/12/28/a-universal-programmer-for-the-bus-pirate/",
+        "id": "62ffd8296b57",
+        "title": "Nordic Semiconductor’s nRF54LM20B ultra-low-power wireless SoC",
+        "summary": "Nordic Semiconductor has released the nRF54LM20B, an ultra-low-power wireless system on chip that pairs a microcontroller with a short-range radio. It&#8217;s the largest memory option in the nRF54L series, with 2 MB of non-volatile memory and 512 KB of RAM. The chip has high-speed USB and is availa...",
+        "url": "https://blog.adafruit.com/2026/12/28/nordic-semiconductors-nrf54lm20b-ultra-low-power-wireless-soc/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:50:48+00:00"
+        "published": "2026-12-28T21:49:24+00:00"
       },
       {
-        "id": "af5cbc92eef0",
-        "title": "Projects For A New Year",
-        "summary": "&#160; The Adafruit Learning System has you covered to help ring in the new year🥳. From countdowns and clocks to celebratory cascades, light up 2027 with one of these quick projects:. New Years Eve Ball Drop Build A Ball Drop with Adafruit Feathers and NeoPixels! NYE Circuit Playground Drop 10&#8230...",
-        "url": "https://blog.adafruit.com/2026/12/28/projects-for-a-new-year/",
+        "id": "263b6f122e0e",
+        "title": "34-year-old Windows 3.1 source code leaks",
+        "summary": "The source code for Windows 3.1 is now on archive.org, 34 years after Microsoft shipped the operating system, Tom&#8217;s Hardware reports. The code came from an IBM OS/2 development CD and holds a Windows 3.1 source tree from March 1992. Microsoft and IBM were partners then, and IBM licensed Window...",
+        "url": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:48:14+00:00"
+        "published": "2026-12-28T21:41:10+00:00"
       },
       {
-        "id": "34d4136ceeae",
-        "title": "Zenith Data Systems history",
-        "summary": "Bradford Morgan White continues his history of Zenith Data Systems at Abort Retry Fail, starting in 1981 with the hiring of John Frank. Frank sold through Zenith&#8217;s existing TV retailers. He aimed at information systems managers in large companies and government agencies. The Z-150 was the comp...",
-        "url": "https://blog.adafruit.com/2026/12/28/zenith-data-systems-history/",
+        "id": "fc3c0beaeac0",
+        "title": "Star Trek Tricorder: a forgotten build brought back to life",
+        "summary": "vishal soni has built a pocket Star Trek Tricorder with an LCARS-style screen, sensors, touch pads, lights and sound, published on Hackster. It&#8217;s based on a Seeed Studio XIAO ESP32S3 Sense, with a BME280 for temperature and pressure and an INA219 for battery voltage and current. The menu scree...",
+        "url": "https://blog.adafruit.com/2026/12/28/star-trek-tricorder-a-forgotten-build-brought-back-to-life/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:45:51+00:00"
+        "published": "2026-12-28T21:27:44+00:00"
       },
       {
-        "id": "db1dd5b2f616",
-        "title": "Battery-powered ESP32-C6 e-ink monitor for CO2, humidity and air quality",
-        "summary": "SmartMeteo has published the firmware and enclosure for a battery-powered indoor climate monitor. It&#8217;s built around an ESP32-C6 with an e-ink screen. It measures CO2, temperature, humidity, pressure and air quality, and keeps its own history on the device. The monitor reports to Home Assistant...",
-        "url": "https://blog.adafruit.com/2026/12/28/battery-powered-esp32-c6-e-ink-monitor-for-co2-humidity-and-air-quality/",
+        "id": "11f9cb68a00a",
+        "title": "Floptini: a USB floppy controller using a Raspberry Pi Pico 2",
+        "summary": "Andrew Lynch has released Floptini, an open source USB floppy disk controller built around a Raspberry Pi Pico 2. It connects vintage Shugart floppy drives to a modern PC over a single USB cable, and it handles 3.5-inch and 5.25-inch drives in single- and double-sided, single- and high-density forms...",
+        "url": "https://blog.adafruit.com/2026/12/28/floptini-a-usb-floppy-controller-on-a-raspberry-pi-pico-2/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:40:33+00:00"
+        "published": "2026-12-28T21:24:08+00:00"
       },
       {
-        "id": "a64b73268078",
-        "title": "Linux… on the PS Vita!",
-        "summary": "Zachary Powell has released LinuxOnVita on GitHub, a Linux distribution for hacked PlayStation Vita consoles. It runs on the PS Vita 1000 OLED, the PS Vita 2000 Slim and the PlayStation TV. The console needs HENkaku or Enso installed first. A setup wizard runs on first launch, and the system has its...",
-        "url": "https://blog.adafruit.com/2026/12/28/linux-on-the-ps-vita/",
+        "id": "23b74e97d349",
+        "title": "DOS64SMP: a x86-64 DOS extender",
+        "summary": "TheWhiteAmbit has released DOS64SMP on GitHub, an x86-64 DOS extender with symmetric multiprocessing that installs as a TSR and stays in memory after it exits. It starts a second processor in 64-bit long mode from 16-bit real mode DOS and leaves it running in the background. The code is written in a...",
+        "url": "https://blog.adafruit.com/2026/12/28/dos64smp-a-x86-64-dos-extender/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:33:22+00:00"
+        "published": "2026-12-28T21:21:14+00:00"
       },
       {
-        "id": "7deddff35338",
-        "title": "The IBM mainframe: how it runs and why it survives",
-        "summary": "Ars Technica has published an explainer on the IBM mainframe, the machine behind most of the world&#8217;s high-volume financial transactions. Two-thirds of Fortune 500 companies run on them. They&#8217;re built to hold 99.999 percent uptime. That&#8217;s about five minutes of outage a year. RAM, CP...",
-        "url": "https://blog.adafruit.com/2026/12/28/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+        "id": "64edc5656a17",
+        "title": "Open-source FPGA board combines three test instruments",
+        "summary": "Rootcastle Engineering &#38; Innovation has published REI-SA25, an open-source mixed-signal test board that combines an oscilloscope, a logic analyzer and a digital multimeter on one PCB. It&#8217;s built around a Lattice ECP5-25F FPGA and connects to a computer over USB-C. The oscilloscope section ...",
+        "url": "https://blog.adafruit.com/2026/12/28/open-source-fpga-board-combines-three-test-instruments/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:25:00+00:00"
+        "published": "2026-12-28T21:16:37+00:00"
       },
       {
-        "id": "ce9770b4c720",
-        "title": "Linux 7.5 lays the groundwork to warn you when your USB-C port is wet",
-        "summary": "Simon Batt at XDA Developers writes about a merge into Linux 7.5 that adds kernel support for USB-C moisture detection. Some laptops and portable devices have shipped with sensors that detect liquid in the port for a few years. The merge gives the kernel a standard way to read them. Phoronix spotted...",
-        "url": "https://blog.adafruit.com/2026/12/28/linux-7-5-lays-the-groundwork-to-warn-you-when-your-usb-c-port-is-wet/",
+        "id": "df3546957f95",
+        "title": "A logic analyzer which runs in a browser",
+        "summary": "The Intronix LogicPort LA1034 is a USB logic analyzer that up until now needed a Windows application to run it. A newly developed  web page controls the hardware directly from the browser. The interface is modeled after the original LogicPort software. The page also runs with simulated signals. Sett...",
+        "url": "https://blog.adafruit.com/2026/12/28/a-logic-analyzer-which-runs-in-a-browser/",
         "source": "Adafruit Industries – Makers, hackers, artists, designers and engineers!",
-        "published": "2026-12-28T15:17:49+00:00"
+        "published": "2026-12-28T21:13:28+00:00"
+      },
+      {
+        "id": "970cf6f66947",
+        "title": "How to make ambient music, a documentary with Fadi Tabbal",
+        "summary": "\"You should always respond to diss tracks.\" Preach. Beirut's Fadi Tabbal finally shares the secrets to his practice, but also why you won't be as good as he is, so probably you shouldn't watch.\nThe post How to make ambient music, a documentary with Fadi Tabbal appeared first on CDM Create Digital Mu...",
+        "url": "https://cdm.link/how-to-make-ambient/",
+        "source": "CDM Create Digital Music",
+        "published": "2026-12-28T19:39:04+00:00"
       },
       {
         "id": "e232c0391def",
@@ -1547,14 +1555,6 @@
         "url": "https://claude.com/resources/articles/claude-3d-builds",
         "source": "Claude Blog",
         "published": "2026-12-21T00:00:00+00:00"
-      },
-      {
-        "id": "8e4d4c2dd588",
-        "title": "Watch an exploration of Push 3’s hidden sensing — and tech overwhelm",
-        "summary": "What do investigations of the Push 3's sensors, reflections on nourishing creativity versus the latest tech, and The X-Files have in common? Watch this video essay to find out.\nThe post Watch an exploration of Push 3&#8217;s hidden sensing &#8212; and tech overwhelm appeared first on CDM Create Digi...",
-        "url": "https://cdm.link/push-3-the-truth-is-out-there/",
-        "source": "CDM Create Digital Music",
-        "published": "2026-12-20T23:47:43+00:00"
       },
       {
         "id": "132f70b56f15",
@@ -2455,6 +2455,14 @@
     ],
     "序(month)": [
       {
+        "id": "5c9b34dde940",
+        "title": "Top 10 Internet Archive News Stories of 2026",
+        "summary": "From news organizations limiting access to the Wayback Machine to the disappearance of government data, 2026 offered plenty of reminders of why the web needs to be preserved. The following [&#8230;]\nThe post Top 10 Internet Archive News Stories of 2026 first appeared on Internet Archive Blogs.",
+        "url": "https://blog.archive.org/2026/12/28/top-10-2026/",
+        "source": "Internet Archive Blogs",
+        "published": "2026-12-28T14:00:00+00:00"
+      },
+      {
         "id": "a79bfc7b81f2",
         "title": "第26屆關西留學生音樂節在大阪舉行",
         "summary": "2026年11月29日（星期日），民主音樂協會在大阪府箕面市立文化藝能劇場主廳舉辦第26屆關西留學生音樂節。  [&#8230;]",
@@ -2653,14 +2661,6 @@
         "url": "https://www.min-on.org/zh-hant/15015/%e9%9f%93%e5%9c%8b%e8%81%b2%e6%a8%82%e5%9c%98%e9%ab%94-la-speranza-%e7%ac%ac%e4%ba%8c%e6%ac%a1%e6%b0%91%e9%9f%b3%e5%b7%a1%e6%bc%94%e5%9c%93%e6%bb%bf%e8%90%bd%e5%b9%95/",
         "source": "Chinese Traditional – Min-On Website",
         "published": "2026-11-19T07:44:12+00:00"
-      },
-      {
-        "id": "97e6d683db50",
-        "title": "How a Town’s Forgotten History Helped Protect Its Drinking Water",
-        "summary": "When word started to circulate in Falmouth, Massachusetts, that the town had proposed housing development near Long Pond, the town’s main water source, Eric Hryniewicz said he was confused. “It [&#8230;]\nThe post How a Town’s Forgotten History Helped Protect Its Drinking Water first appeared on Inte...",
-        "url": "https://blog.archive.org/2026/11/17/the-falmouth-story/",
-        "source": "Internet Archive Blogs",
-        "published": "2026-11-17T16:00:00+00:00"
       },
       {
         "id": "2a9f949bdced",
